@@ -1,0 +1,73 @@
+{
+  "format": 1,
+  "version": "1.1.0",
+  "system": "windows-x64",
+  "files": [
+    {
+      "path": "LICENCES.md",
+      "size": 24023,
+      "sha256": "cb59f5969c4b42e922c63e637d9eef3aa130585a9b42f05169142aaeceb140e8",
+      "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.1.0/LICENCES.md-cb59f5969c4b.zst",
+      "packed": 6383
+    },
+    {
+      "path": "licences-tierces.txt",
+      "size": 702972,
+      "sha256": "6a3a7dc26e1a18b727e42dd860e5d05e1ec898b62ef7acc039b9ca8bc43221f3",
+      "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.1.0/licences-tierces.txt-6a3a7dc26e1a.zst",
+      "packed": 30174
+    },
+    {
+      "path": "packs/LICENCE-sam2.txt",
+      "size": 12009,
+      "sha256": "0f4177704128733ada71e3fc3a096d994d66794ec6e63eaee547e1e444b0a2bb",
+      "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.1.0/packs-LICENCE-sam2.txt-0f4177704128.zst",
+      "packed": 4139
+    },
+    {
+      "path": "packs/objet.pack",
+      "size": 28576787,
+      "sha256": "7e7f725c1a46bb5f03f00931866224dc3424bd82681d4cf1a754e8ace2950ac3",
+      "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.1.0/packs-objet.pack-7e7f725c1a46.zst",
+      "packed": 28577453
+    },
+    {
+      "path": "packs/polices-affiches.pack",
+      "size": 52473784,
+      "sha256": "57615ea5b1cba97edc76d601ee8b951089cc769273004f5ba40cbceecf2db854",
+      "url": "",
+      "packed": 52335217,
+      "cut": [
+        {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.1.0/packs-polices-affiches.pack-57615ea5b1cb.zst.1",
+          "size": 50331648
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.1.0/packs-polices-affiches.pack-57615ea5b1cb.zst.2",
+          "size": 2003569
+        }
+      ]
+    },
+    {
+      "path": "packs/polices-base.pack",
+      "size": 39855265,
+      "sha256": "5eb6a14e9dc304ec61e94b26714681cd50b197a2e487259ba743bc70d5cb5d6f",
+      "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.1.0/packs-polices-base.pack-5eb6a14e9dc3.zst",
+      "packed": 39780299
+    },
+    {
+      "path": "packs/polices-manuscrites.pack",
+      "size": 37791581,
+      "sha256": "56adfa4abc5dbd3fed7c211a773f4742d1b502a7fb770b5cfd95ea644da1a232",
+      "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.1.0/packs-polices-manuscrites.pack-56adfa4abc5d.zst",
+      "packed": 37239036
+    },
+    {
+      "path": "perfect-crop.exe",
+      "size": 124042752,
+      "sha256": "b12f89a605529256f45b1a6e6df5d5b0cb61d4084751ddcf32814f16e07a5403",
+      "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.1.0/perfect-crop.exe-b12f89a60552.zst",
+      "packed": 46421172
+    }
+  ]
+}
