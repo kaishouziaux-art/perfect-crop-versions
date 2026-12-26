@@ -1,0 +1,133 @@
+{
+  "format": 1,
+  "page": "https://github.com/kaishouziaux-art/perfect-crop-versions",
+  "posts": [
+    {
+      "version": "1.1.0",
+      "date": "2026-12-27",
+      "title": {
+        "en": "The tearable poster, and news inside the app",
+        "fr": "L'affiche à déchirer, et les nouveautés dans le logiciel",
+        "ja": "破れるポスターと、アプリ内のお知らせ",
+        "ru": "Плакат, который можно порвать, и новости прямо в программе",
+        "zh": "可撕海报，以及应用内的新功能动态"
+      },
+      "points": [
+        {
+          "icon": "tear",
+          "name": {
+            "en": "Tearable poster",
+            "fr": "Affiche à déchirer",
+            "ja": "破れるポスター",
+            "ru": "Разрываемый плакат",
+            "zh": "可撕海报"
+          },
+          "text": {
+            "en": "Paste a layer like a creased poster, then pull it with the mouse: the paper folds back, rolls up or comes off, and the image below shows through.",
+            "fr": "Collez un calque comme une affiche froissée, puis tirez dessus à la souris : le papier se replie, s'enroule ou s'arrache, et l'image du dessous apparaît.",
+            "ja": "レイヤーをしわの寄ったポスターのように貼り、マウスで引っぱると、紙が折れ返ったり、丸まったり、はがれたりして、下の画像が現れます。",
+            "ru": "Наклейте слой, как мятый плакат, и потяните за него мышью: бумага отгибается, сворачивается или отрывается, и под ней видно изображение.",
+            "zh": "把图层像皱巴巴的海报一样贴上去，再用鼠标一拉：纸会翻折、卷起或被撕掉，露出下面的图像。"
+          }
+        },
+        {
+          "icon": "ground",
+          "name": {
+            "en": "Shadow, reflection and scene colors",
+            "fr": "Ombre, reflet et couleurs de la scène",
+            "ja": "影、映り込み、シーンの色",
+            "ru": "Тень, отражение и цвета сцены",
+            "zh": "阴影、倒影与场景色彩"
+          },
+          "text": {
+            "en": "A cut-out object takes on the photo's light and colors, casts its shadow on the ground and reflects in it.",
+            "fr": "Un objet détouré prend la lumière et les couleurs de la photo, pose son ombre au sol et s'y reflète.",
+            "ja": "切り抜いたオブジェクトが写真の光と色になじみ、地面に影を落とし、床に映り込みます。",
+            "ru": "Вырезанный объект перенимает свет и цвета фотографии, отбрасывает тень на землю и отражается в полу.",
+            "zh": "抠出的物体会融入照片的光线和色彩，在地面投下阴影并映出倒影。"
+          }
+        },
+        {
+          "icon": "bulb",
+          "name": {
+            "en": "Movable lamps",
+            "fr": "Lampes mobiles",
+            "ja": "動かせるランプ",
+            "ru": "Подвижные лампы",
+            "zh": "可移动灯光"
+          },
+          "text": {
+            "en": "Three lamps to move across the image and relight a photo.",
+            "fr": "Trois lampes à déplacer sur l'image pour rééclairer une photo.",
+            "ja": "画像の上で動かせる3つのランプで、写真の光を当て直せます。",
+            "ru": "Три лампы, которые можно двигать по изображению, чтобы заново осветить фотографию.",
+            "zh": "三盏可在图像上移动的灯，为照片重新打光。"
+          }
+        },
+        {
+          "icon": "compare",
+          "name": {
+            "en": "Before and after",
+            "fr": "Avant et après",
+            "ja": "ビフォーアフター",
+            "ru": "До и после",
+            "zh": "前后对比"
+          },
+          "text": {
+            "en": "The Y key compares with the starting image. A “before and after” picture is made in one click.",
+            "fr": "La touche Y compare avec l'image de départ. Une image « avant et après » se crée en un clic.",
+            "ja": "Yキーで元の画像と比較できます。「ビフォーアフター」画像もワンクリックで作れます。",
+            "ru": "Клавиша Y сравнивает с исходным изображением. Картинка «до и после» создаётся одним щелчком.",
+            "zh": "按 Y 键即可与原图对比。一键生成“前后对比”图。"
+          }
+        },
+        {
+          "icon": "history",
+          "name": {
+            "en": "Making-of film",
+            "fr": "Film de création",
+            "ja": "制作過程ムービー",
+            "ru": "Фильм о создании",
+            "zh": "创作过程短片"
+          },
+          "text": {
+            "en": "Your steps become a short animation to share.",
+            "fr": "Vos étapes deviennent une petite animation à partager.",
+            "ja": "作業の手順が、共有できる短いアニメーションになります。",
+            "ru": "Ваши шаги превращаются в короткую анимацию, которой можно поделиться.",
+            "zh": "您的每一步都会变成一段可分享的小动画。"
+          }
+        },
+        {
+          "icon": "news",
+          "name": {
+            "en": "What's new",
+            "fr": "Actualités",
+            "ja": "新着情報",
+            "ru": "Что нового",
+            "zh": "新功能"
+          },
+          "text": {
+            "en": "New versions show up here and install in one click. Your work reopens by itself.",
+            "fr": "Les nouvelles versions arrivent ici et s'installent en un clic. Votre travail se rouvre tout seul.",
+            "ja": "新しいバージョンがここに届き、ワンクリックでインストールできます。作業は自動で開き直されます。",
+            "ru": "Новые версии появляются здесь и устанавливаются одним щелчком. Ваша работа откроется сама.",
+            "zh": "新版本会出现在这里，一键即可安装。您的工作会自动重新打开。"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.1.0/1.1.0.webp",
+        "sha256": "5cc82f50f0f5563c7dfd62e093b74c5aa6fc3b8beb0aa782f2f2dd4b2fdb09a0",
+        "size": 54124
+      },
+      "builds": {
+        "windows-x64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.1.0/fichiers-1.1.0-windows-x64.json",
+          "sha256": "647ae7bbbf23925b458737cd184e44fe805c771a550280f5b3a629e18a0672a4",
+          "size": 2943
+        }
+      }
+    }
+  ]
+}
