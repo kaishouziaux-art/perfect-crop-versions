@@ -2,4 +2,5 @@
 *.zst* -delta
 *.diff* -delta
 *.zip -delta
+*.dmg -delta
 *.webp -delta
