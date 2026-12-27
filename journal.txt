@@ -1,0 +1,147 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261227141601
+Username: runnervm4wwbs\runneradmin
+RunAs User: runnervm4wwbs\runneradmin
+Configuration Name: 
+Machine: runnervm4wwbs (Microsoft Windows NT 10.0.20348.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.EXE -command . 'D:\a\_temp\03ffc829-613f-431f-b750-0a97e8907c8f.ps1'
+Process ID: 4732
+PSVersion: 5.1.20348.6016
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.20348.6016
+BuildVersion: 10.0.20348.6016
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+=== Machine  (14:16:01)
+Microsoft Windows Server 2022 Datacenter 10.0.20348 64-bit
+carte : Microsoft Hyper-V Video 10.0.20348.1
+mÃ©moire : 16 Go
+
+=== Protections  (14:16:02)
+SmartScreen (rÃ©glage de l'explorateur) : []
+SmartScreen (rÃ¨gle de l'administrateur) : [] []
+ContrÃ´le intelligent des applications : []
+
+
+AMRunningMode                 : Normal
+AntivirusEnabled              : True
+RealTimeProtectionEnabled     : False
+IoavProtectionEnabled         : False
+AntivirusSignatureVersion     : 1.467.199.0
+AntivirusSignatureLastUpdated : 12/27/2026 7:13:33 AM
+
+
+
+
+=== TÃ©lÃ©chargement avec chrome  (14:16:02)
+capture 10-chrome : 1024 x 768
+  PerfectCrop-1.4.0-installateur-leger.zip 76349868
+  marque Internet de PerfectCrop-1.4.0-installateur-leger.zip : [ZoneTransfer] ZoneId=3 HostUrl=https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/PerfectCrop-1.4.0-installateur-leger.zip
+  fenÃªtre : chrome | Untitled - Google Chrome
+  fenÃªtre : hosted-compute-agent | C:\ProgramData\GitHub\HostedComputeAgent\hosted-compute-agent
+  fenÃªtre : TextInputHost | Windows Input Experience
+
+=== TÃ©lÃ©chargement avec edge  (14:16:17)
+capture 10-edge : 1024 x 768
+  PerfectCrop-1.4.0-installateur-leger.zip 76349868
+  marque Internet de PerfectCrop-1.4.0-installateur-leger.zip : [ZoneTransfer] ZoneId=3 HostUrl=https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/PerfectCrop-1.4.0-installateur-leger.zip
+  fenÃªtre : hosted-compute-agent | C:\ProgramData\GitHub\HostedComputeAgent\hosted-compute-agent
+  fenÃªtre : msedge | Untitled - Profile 1 - Microsoft​ Edge
+  fenÃªtre : TextInputHost | Windows Input Experience
+sha256 AC345B9A234EA9C9E1AE15C276CCF36622284968C8BD1C5A9DDE1929B12FE9B6
+
+=== Antivirus de Windows  (14:16:29)
+AntiSpyware Signature Version: 1.467.199.0
+AntiVirus Signature Version: 1.467.199.0
+Signature update finished. No updates needed
+Scan starting...
+Scan finished.
+Scanning C:\Users\runneradmin\Downloads\PerfectCrop-1.4.0-installateur-leger.zip was skipped.
+code du contrÃ´le du zip : 0 (0 = rien trouvÃ©, 2 = menace)
+
+=== Extraction par Windows  (14:16:30)
+  PerfectCrop-1.4.0-installateur-leger.exe 76371759
+  marque Internet de PerfectCrop-1.4.0-installateur-leger.exe : [ZoneTransfer] ZoneId=3 ReferrerUrl=C:\Users\runneradmin\Downloads\PerfectCrop-1.4.0-installateur-leger.zip
+
+
+Status            : NotSigned
+StatusMessage     : The file C:\Users\runneradmin\Downloads\extrait\PerfectCrop-1.4.0-installateur-leger.exe is not
+                    digitally signed. You cannot run this script on the current system. For more information about
+                    running scripts and setting execution policy, see about_Execution_Policies at
+                    https:/go.microsoft.com/fwlink/?LinkID=135170
+SignerCertificate :
+
+
+
+Scan starting...
+Scan finished.
+Scanning C:\Users\runneradmin\Downloads\extrait\PerfectCrop-1.4.0-installateur-leger.exe was skipped.
+code du contrÃ´le de l'installateur : 0
+
+=== Premier lancement, comme un double-clic  (14:16:32)
+protection SmartScreen allumÃ©e sur la machine d'essai
+  explorateur en marche, session 2
+  session de l'essai : 2
+capture 20-double-clic : 1024 x 768
+  fenÃªtre : explorer | Window Dialog
+  fenÃªtre : hosted-compute-agent | C:\ProgramData\GitHub\HostedComputeAgent\hosted-compute-agent
+  fenÃªtre : TextInputHost | Windows Input Experience
+  processus : smartscreen 2716
+capture 21-informations : 1024 x 768
+
+=== Installation  (14:16:52)
+code 0 en 7 s
+  desinstaller.exe 176800
+  fichiers.txt 95
+  licences-tierces.txt 702972
+  LICENCES.md 24023
+  perfect-crop.exe 137038336
+  packs\LICENCE-sam2.txt 12009
+  packs\objet.pack 28576787
+  marque Internet de perfect-crop.exe : aucune
+Scan starting...
+Scan finished.
+Scanning C:\Users\runneradmin\AppData\Local\Programs\Perfect Crop found no threats.
+code du contrÃ´le du dossier installÃ© : 0
+
+=== DÃ©marrage  (14:17:00)
+capture 30-apres-05s : 1024 x 768
+capture 30-apres-10s : 1024 x 768
+capture 30-apres-20s : 1024 x 768
+capture 30-apres-40s : 1024 x 768
+en marche : True, mÃ©moire 173 Mo, processeur 20 s
+  fenÃªtre : explorer | Open File - Security Warning
+  fenÃªtre : hosted-compute-agent | C:\ProgramData\GitHub\HostedComputeAgent\hosted-compute-agent
+  fenÃªtre : perfect-crop | Plage d'Ã©tÃ© - Perfect Crop
+  fenÃªtre : TextInputHost | Windows Input Experience
+capture 31-plugins : 1024 x 768
+capture 32-recherche : 1024 x 768
+capture 33-exporter : 1024 x 768
+toujours en marche : True
+capture 34-fermeture : 1024 x 768
+fermÃ©e : True
+  actualites 1
+  courrier 1
+  vignettes 1
+  instance 0
+  preferences.json 866
+  actualites\fil.json 27614
+  vignettes\be69954a4e5f3d1f.webp 41746
+
+=== Mesure de vitesse  (14:18:11)
+mesure arrÃªtÃ©e aprÃ¨s 150 s
+
+=== DÃ©sinstallation  (14:20:41)
+dossier du logiciel encore lÃ  : False
+clÃ© de dÃ©sinstallation encore lÃ  : False
+
+=== Fin  (14:20:50)
+**********************
+Windows PowerShell transcript end
+End time: 20261227142050
+**********************
