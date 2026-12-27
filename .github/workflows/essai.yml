@@ -12,11 +12,11 @@ jobs:
       matrix:
         mac: [macos-26-intel, macos-15-intel, macos-26, macos-15]
     runs-on: ${{ matrix.mac }}
-    timeout-minutes: 25
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - run: bash essai/temoin.sh
-        timeout-minutes: 18
+      - run: bash essai/essai.sh
+        timeout-minutes: 24
       - if: always()
         env:
           JETON: ${{ github.token }}
