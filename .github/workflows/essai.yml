@@ -1,0 +1,23 @@
+# Essaie l'application Mac sur de vrais Mac. Cette branche ne contient que l'application emballée et ce qui l'essaie.
+name: essai-mac
+on:
+  push:
+    branches: [essais-mac]
+permissions:
+  contents: write
+jobs:
+  essai:
+    strategy:
+      fail-fast: false
+      matrix:
+        mac: [macos-15]
+    runs-on: ${{ matrix.mac }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash essai/essai.sh
+      - if: always()
+        env:
+          JETON: ${{ github.token }}
+          MAC: ${{ matrix.mac }}
+        run: bash essai/rendre.sh
