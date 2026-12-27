@@ -1,0 +1,62 @@
+
+== machine (18:39:25)
+ProductName:		macOS
+ProductVersion:		26.7.3
+BuildVersion:		25G342
+x86_64
+Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz
+15032385536
+4
+2026-12-27 18:39:25.614 system_profiler[1347:8625] Device PreExisted [00000001000002ed] Apple Paravirtual device
+Graphics/Displays:
+    Apple Paravirtualized Graphics Device:
+      Chipset Model: Apple Paravirtualized Graphics Device
+      Type: GPU
+      VRAM (Total): 64 MB
+      Vendor: Apple (0x106b)
+      Device ID: 0xeeee
+      Revision ID: 0x0000
+      Metal Support: Metal 2
+      Displays:
+        Display:
+          Resolution: 1920 x 1080 (1080p FHD - Full High Definition)
+          UI Looks like: 1920 x 1080 @ 30.00Hz
+          Framebuffer Depth: 24-Bit Color (ARGB8888)
+          Main Display: Yes
+          Mirror: Off
+          Online: Yes
+          Connection Type: Internal
+
+== la machine se calme (18:39:56)
+charge 48
+charge 32
+charge 23
+charge 17
+charge 13
+charge 10
+charge 9
+18:43  up 6 mins, 1 user, load averages: 8.54 28.42 18.74
+
+== une application vide ouvre-t-elle la fenêtre d'enregistrement ? (18:43:09)
+  1.72 s  avant +savePanel
+ 59.85 s  +savePanel rend NSSavePanel
+ 59.94 s  beginSheetModal revenu
+ 66.39 s  feuille (465.0, 435.0, 370.0, 182.0) visible true
+ 69.84 s  répondu 0 /Users/runner/Documents/essai du témoin
+
+== le fichier à télécharger, comme une personne (18:44:21)
+-rw-r--r--  1 runner  staff  79862901 Dec 27 18:44 /Users/runner/Downloads/PerfectCrop-1.5.1-mac-intel.dmg
+a0f3ff792edc808a45b942b7d9dd6ce89f45be9fa9000635bfa9ff57570d44f0  /Users/runner/Downloads/PerfectCrop-1.5.1-mac-intel.dmg
+verified   CRC32 $9240975E
+hdiutil: verify: checksum of "/Users/runner/Downloads/PerfectCrop-1.5.1-mac-intel.dmg" is VALID
+/dev/disk20s1       	Apple_partition_map            	
+/dev/disk20s2       	Apple_Driver_ATAPI             	
+/dev/disk20s3       	Apple_HFSX                     	/Volumes/Perfect Crop
+total 584
+drwxr-xr-x@ 7 runner  staff     238 Dec 27 18:06 .
+drwxr-xr-x  4 root    wheel     128 Dec 27 18:44 ..
+-rw-r--r--  1 runner  staff   16388 Dec 27 18:06 .DS_Store
+drwxr-xr-x  3 runner  staff     102 Dec 27 18:06 .fond
+-rw-r--r--  1 runner  staff  270344 Dec 27 18:06 .VolumeIcon.icns
+lrw-r--r--  1 runner  staff      13 Dec 27 18:06 Applications -> /Applications
+drwxr-xr-x  3 runner  staff     102 Dec 27 18:06 Perfect Crop.app
