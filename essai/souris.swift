@@ -13,6 +13,16 @@ func window() {
     org = best.origin
     print("fenêtre", Int(best.minX), Int(best.minY), Int(best.width), Int(best.height))
 }
+// Toutes les fenêtres à l'écran du logiciel et du service de macOS qui montre les fichiers.
+func liste() {
+    let all = CGWindowListCopyWindowInfo([.optionAll], kCGNullWindowID) as? [[String: Any]] ?? []
+    for w in all {
+        let o = w[kCGWindowOwnerName as String] as? String ?? ""
+        if o.contains("Perfect") || o.contains("perfect") || o.lowercased().contains("panel") {
+            print("  ", o, w[kCGWindowLayer as String] ?? "", w[kCGWindowIsOnscreen as String] ?? "cachée", w[kCGWindowBounds as String] ?? "", w[kCGWindowAlpha as String] ?? "")
+        }
+    }
+}
 func nap(_ s: Double) { usleep(UInt32(s * 1e6)) }
 func mouse(_ t: CGEventType, _ at: CGPoint, _ b: CGMouseButton = .left, _ n: Int64 = 1, _ f: CGEventFlags = []) {
     let e = CGEvent(mouseEventSource: src, mouseType: t, mouseCursorPosition: at, mouseButton: b)!
@@ -43,10 +53,23 @@ func key(_ c: CGKeyCode, _ f: CGEventFlags) {
         nap(0.03)
     }
 }
+/// Un texte, signe par signe, comme un clavier.
+func type(_ s: String) {
+    for c in s {
+        let u = Array(String(c).utf16)
+        for down in [true, false] {
+            let e = CGEvent(keyboardEventSource: src, virtualKey: 0, keyDown: down)!
+            e.flags = []
+            e.keyboardSetUnicodeString(stringLength: u.count, unicodeString: u)
+            e.post(tap: .cghidEventTap)
+            nap(0.02)
+        }
+    }
+}
 var last = CGEvent(source: nil)!.location
 for c in CommandLine.arguments.dropFirst().joined(separator: " ").split(separator: ",") {
     let a = c.split(separator: " ").map(String.init)
-    let f = flags(a.last ?? "")
+    let f = flags(a.dropFirst().joined(separator: " "))
     switch a[0] {
     case "va": glide(last, p(a[1], a[2]), .mouseMoved); last = p(a[1], a[2])
     case "clic": last = p(a[1], a[2]); mouse(.mouseMoved, last); nap(0.15); mouse(.leftMouseDown, last, .left, 1, f); nap(0.06); mouse(.leftMouseUp, last, .left, 1, f)
@@ -63,6 +86,8 @@ for c in CommandLine.arguments.dropFirst().joined(separator: " ").split(separato
         }
     case "touche": key(CGKeyCode(a[1])!, f)
     case "fen": window()
+    case "tape": type(a.dropFirst().joined(separator: " "))
+    case "liste": liste()
     case "dort": nap(Double(a[1])!)
     default: print("inconnu", a)
     }

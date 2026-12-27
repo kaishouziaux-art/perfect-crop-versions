@@ -58,7 +58,15 @@ dit "plein écran"; $M touche 3 cmd ctrl, dort 2.5, fen; vue 11-plein 1; $M touc
 
 dit presse-papiers; $M touche 8 cmd, dort 1.5; lim 10 osascript -e 'clipboard info'
 sips -Z 700 -s format png ~/essai/plage.jpg --out /tmp/petite.png > /dev/null; lim 10 osascript -e 'set the clipboard to (read (POSIX file "/tmp/petite.png") as «class PNGf»)'; $M touche 9 cmd, dort 2; vue 13-colle 1
-dit "enregistrer sous, la fenêtre de macOS"; $M touche 1 cmd, dort 2; vue 14-enregistrer 1; $M touche 53, dort 1; vivant
+dit "enregistrer sous, la fenêtre de macOS"
+pile() { lim 25 sample "$(pgrep -x perfect-crop | head -1)" 1 5 -mayDie -file "/tmp/$1.txt" > /dev/null 2>&1; sed -n '/Call graph/,/Total number in stack/p' "/tmp/$1.txt" | cut -c1-190 | head -150 > "$O/$1.txt"; }
+panneaux() { $M liste 2> /dev/null; lim 20 osascript -e "tell application \"System Events\" to tell ($P) to get {name, subrole, position, size} of every window"; }
+$M touche 1 cmd, dort 2; vue 14-enregistrer 1; pile pile-1; panneaux
+for k in 1 2 3 4; do sleep 3; vue "14-enregistrer-$k" 0 1100; done; pile pile-2; panneaux; vivant
+$M touche 53, dort 1.5; vue 14-ferme 0 1100; vivant
+dit "enregistrer pour de vrai"; $M touche 1 cmd, dort 6, tape essai du mac, dort 1; vue 14-nomme 0; $M touche 36, dort 4; vue 14-fait 0; find ~ -name "essai du mac*" -not -path "*/Library/*" 2> /dev/null; vivant
+dit "ouvrir par la fenêtre de macOS"; $M touche 31 cmd, dort 6; vue 14-ouvrir 0; $M touche 5 cmd shift, dort 2, tape $HOME/essai/plage.jpg, dort 1, touche 36, dort 2, touche 36, dort 4; vue 14-ouvert 0; vivant
+$M touche 53, dort 1; $M fen, touche 11, dort 0.4, tire 600 600 900 700, dort 1
 dit "quitter avec un travail non enregistré"; $M touche 12 cmd; vue 15-quitter 2; vivant; $M touche 53, dort 0.5; vivant
 dit "le même, demandé par le Dock"; (lim 15 osascript -e 'tell application id "app.perfect-crop.desktop" to quit' &); vue 16-quitter-dock 4; vivant; $M touche 53, dort 0.5
 dit "réduire puis revenir"; $M touche 46 cmd ctrl, dort 2.5; vue 17-reduite 0; open -a "$A"; vue 18-revenue 2; vivant
