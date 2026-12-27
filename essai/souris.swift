@@ -1,7 +1,18 @@
 // Souris et clavier d'essai : souris <commande> [arguments]... , plusieurs à la suite, séparées par une virgule.
 import Cocoa
 let src = CGEventSource(stateID: .hidSystemState)
-func p(_ x: String, _ y: String) -> CGPoint { CGPoint(x: Double(x)!, y: Double(y)!) }
+var org = CGPoint.zero
+func p(_ x: String, _ y: String) -> CGPoint { CGPoint(x: org.x + Double(x)!, y: org.y + Double(y)!) }
+/// La plus grande fenêtre de l'application : son coin devient l'origine des positions.
+func window() {
+    let l = CGWindowListCopyWindowInfo([.optionOnScreenOnly], kCGNullWindowID) as? [[String: Any]] ?? []
+    var best = CGRect.zero
+    for w in l where (w[kCGWindowOwnerName as String] as? String ?? "").hasPrefix("Perfect Crop") || (w[kCGWindowOwnerName as String] as? String) == "perfect-crop" {
+        if let d = w[kCGWindowBounds as String] as? NSDictionary, let r = CGRect(dictionaryRepresentation: d), r.width * r.height > best.width * best.height, (w[kCGWindowLayer as String] as? Int) == 0 { best = r }
+    }
+    org = best.origin
+    print("fenêtre", Int(best.minX), Int(best.minY), Int(best.width), Int(best.height))
+}
 func nap(_ s: Double) { usleep(UInt32(s * 1e6)) }
 func mouse(_ t: CGEventType, _ at: CGPoint, _ b: CGMouseButton = .left, _ n: Int64 = 1, _ f: CGEventFlags = []) {
     let e = CGEvent(mouseEventSource: src, mouseType: t, mouseCursorPosition: at, mouseButton: b)!
@@ -51,6 +62,7 @@ for c in CommandLine.arguments.dropFirst().joined(separator: " ").split(separato
             e.post(tap: .cghidEventTap); nap(0.016)
         }
     case "touche": key(CGKeyCode(a[1])!, f)
+    case "fen": window()
     case "dort": nap(Double(a[1])!)
     default: print("inconnu", a)
     }
