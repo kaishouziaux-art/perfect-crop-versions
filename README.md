@@ -2,7 +2,7 @@
 
 Retouche d'image, affiches et formats liés, sans Internet et sans abonnement. Windows 10 et 11, 64 bits.
 
-- **[Télécharger l'installateur](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.2.0-installateur-leger.zip)** (74 Mo, dans un zip). Il est léger : les polices
+- **[Télécharger l'installateur](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.3.0-installateur-leger.zip)** (75 Mo, dans un zip). Il est léger : les polices
   supplémentaires arrivent avec la première mise à jour.
 - **Déjà installé ?** Les nouvelles versions arrivent dans le logiciel : menu du logo, « Actualités ».
 
@@ -10,6 +10,14 @@ L'installateur n'a pas encore de certificat. Si Windows affiche « Windows a pro
 complémentaires », puis « Exécuter quand même ».
 
 Cette page contient les versions prêtes à installer, pas le code du logiciel.
+
+### 1.3.0 · 110 nouveaux plugins
+
+- **Affiches et cartes** : Affiche de film ou de voyage, carte de joueur, jaquette de jeu, ticket, étiquette de prix, graphique : vos mots et votre photo se mettent en page tout seuls.
+- **Lettres et titres** : Un mot en flammes, en glace, en coulures, en ampoules, en dorure ou en lettres découpées, posé directement sur l'image.
+- **Dessiné, fait main** : Manga, estampe japonaise, carte à gratter, cubisme, boutons, dés, papier roulé, émail : la photo devient une œuvre.
+- **Outils pratiques** : Changer le ciel, révéler un vieux négatif, effacer un fond vert, nettoyer un scan, corriger les yeux rouges ou l'objectif.
+- **Motifs, paysages et matières** : Zellige, pied-de-poule, montagnes dans la brume, plan de ville, lave, carbone, pavés : 34 images réglables, créées à partir de rien.
 
 ### 1.2.0 · Vos visuels sur de vraies photos
 
@@ -31,13 +39,21 @@ Cette page contient les versions prêtes à installer, pas le code du logiciel.
 
 Photo editing, posters and linked formats, with no Internet and no subscription. Windows 10 and 11, 64-bit.
 
-- **[Download the installer](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.2.0-installateur-leger.zip)** (74 MB, in a zip). It is a light one: the extra fonts come
+- **[Download the installer](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.3.0-installateur-leger.zip)** (75 MB, in a zip). It is a light one: the extra fonts come
   with the first update.
 - **Already installed?** New versions show up in the app: logo menu, "What's new".
 
 The installer has no certificate yet. If Windows shows "Windows protected your PC", choose "More info", then "Run anyway".
 
 This page holds the versions ready to install, not the source code.
+
+### 1.3.0 · 110 new plugins
+
+- **Posters and cards**: Movie or travel poster, player card, game cover, ticket, price tag, chart: your words and your photo lay themselves out.
+- **Letters and titles**: A word in flames, ice, drips, light bulbs, gold foil or cut-out letters, placed right on the image.
+- **Drawn and handmade**: Manga, Japanese print, scratchboard, cubism, buttons, dice, quilled paper, enamel: the photo becomes a piece of art.
+- **Handy tools**: Swap the sky, develop an old negative, remove a green screen, clean up a scan, fix red eyes or the lens.
+- **Patterns, landscapes and materials**: Zellige, houndstooth, misty mountains, city map, lava, carbon fiber, cobblestones: 34 adjustable images made from nothing.
 
 ### 1.2.0 · Your artwork on real photos
 

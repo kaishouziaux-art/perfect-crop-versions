@@ -3,6 +3,116 @@
   "page": "https://github.com/kaishouziaux-art/perfect-crop-versions",
   "posts": [
     {
+      "version": "1.3.0",
+      "date": "2026-12-27",
+      "title": {
+        "en": "110 new plugins",
+        "fr": "110 nouveaux plugins",
+        "ja": "新しいプラグインが110個",
+        "ru": "110 новых плагинов",
+        "zh": "新增110个插件"
+      },
+      "points": [
+        {
+          "icon": "image",
+          "name": {
+            "en": "Posters and cards",
+            "fr": "Affiches et cartes",
+            "ja": "ポスターとカード",
+            "ru": "Плакаты и открытки",
+            "zh": "海报与卡片"
+          },
+          "text": {
+            "en": "Movie or travel poster, player card, game cover, ticket, price tag, chart: your words and your photo lay themselves out.",
+            "fr": "Affiche de film ou de voyage, carte de joueur, jaquette de jeu, ticket, étiquette de prix, graphique : vos mots et votre photo se mettent en page tout seuls.",
+            "ja": "映画や旅のポスター、選手カード、ゲームのパッケージ、チケット、値札、グラフ。言葉と写真が自動でレイアウトされます。",
+            "ru": "Афиша фильма или путешествия, карточка игрока, обложка игры, билет, ценник, диаграмма: ваши слова и фотография верстаются сами.",
+            "zh": "电影或旅行海报、球员卡、游戏封面、票券、价签、图表：文字和照片会自动排好版。"
+          }
+        },
+        {
+          "icon": "letters",
+          "name": {
+            "en": "Letters and titles",
+            "fr": "Lettres et titres",
+            "ja": "文字とタイトル",
+            "ru": "Буквы и заголовки",
+            "zh": "字母与标题"
+          },
+          "text": {
+            "en": "A word in flames, ice, drips, light bulbs, gold foil or cut-out letters, placed right on the image.",
+            "fr": "Un mot en flammes, en glace, en coulures, en ampoules, en dorure ou en lettres découpées, posé directement sur l'image.",
+            "ja": "炎、氷、したたり、電球、箔押し、切り抜き文字。言葉をそのまま画像の上に置けます。",
+            "ru": "Слово из огня, льда, потёков, лампочек, позолоты или вырезанных букв прямо на изображении.",
+            "zh": "用火焰、冰块、滴落、灯泡、烫金或剪贴字做成的文字，直接放在图像上。"
+          }
+        },
+        {
+          "icon": "brush",
+          "name": {
+            "en": "Drawn and handmade",
+            "fr": "Dessiné, fait main",
+            "ja": "描く、手で作る",
+            "ru": "Нарисовано и сделано руками",
+            "zh": "手绘与手作"
+          },
+          "text": {
+            "en": "Manga, Japanese print, scratchboard, cubism, buttons, dice, quilled paper, enamel: the photo becomes a piece of art.",
+            "fr": "Manga, estampe japonaise, carte à gratter, cubisme, boutons, dés, papier roulé, émail : la photo devient une œuvre.",
+            "ja": "漫画、浮世絵、スクラッチアート、キュビスム、ボタン、サイコロ、ペーパークイリング、七宝。写真が作品になります。",
+            "ru": "Манга, японская гравюра, скретчборд, кубизм, пуговицы, игральные кости, квиллинг, эмаль: фотография становится произведением.",
+            "zh": "漫画、浮世绘、刮画、立体主义、纽扣、骰子、衍纸、珐琅：照片变成作品。"
+          }
+        },
+        {
+          "icon": "sun",
+          "name": {
+            "en": "Handy tools",
+            "fr": "Outils pratiques",
+            "ja": "便利なツール",
+            "ru": "Полезные инструменты",
+            "zh": "实用工具"
+          },
+          "text": {
+            "en": "Swap the sky, develop an old negative, remove a green screen, clean up a scan, fix red eyes or the lens.",
+            "fr": "Changer le ciel, révéler un vieux négatif, effacer un fond vert, nettoyer un scan, corriger les yeux rouges ou l'objectif.",
+            "ja": "空の差し替え、古いネガの現像、グリーンバックの除去、スキャンの掃除、赤目やレンズのゆがみの補正ができます。",
+            "ru": "Заменить небо, проявить старый негатив, убрать зелёный фон, очистить скан, исправить красные глаза или искажения объектива.",
+            "zh": "更换天空、冲洗老底片、去除绿幕、清理扫描件、修正红眼或镜头变形。"
+          }
+        },
+        {
+          "icon": "weave",
+          "name": {
+            "en": "Patterns, landscapes and materials",
+            "fr": "Motifs, paysages et matières",
+            "ja": "模様、風景、素材",
+            "ru": "Узоры, пейзажи и материалы",
+            "zh": "图案、风景与材质"
+          },
+          "text": {
+            "en": "Zellige, houndstooth, misty mountains, city map, lava, carbon fiber, cobblestones: 34 adjustable images made from nothing.",
+            "fr": "Zellige, pied-de-poule, montagnes dans la brume, plan de ville, lave, carbone, pavés : 34 images réglables, créées à partir de rien.",
+            "ja": "ゼリージュ、千鳥格子、霧の山、街の地図、溶岩、カーボン、石畳。何もないところから作れる、調整できる34種類の画像です。",
+            "ru": "Зеллидж, гусиная лапка, горы в тумане, карта города, лава, карбон, брусчатка: 34 настраиваемых изображения с нуля.",
+            "zh": "摩洛哥瓷砖、千鸟格、雾中群山、城市地图、熔岩、碳纤维、石板路：34种可调节的图像，凭空生成。"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.3.0/1.3.0.webp",
+        "sha256": "16fb9655abb090c28f53d556d84917b451cfac5c082b4fc20fd88852b6d24b77",
+        "size": 201068
+      },
+      "builds": {
+        "windows-x64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.3.0/fichiers-1.3.0-windows-x64.json",
+          "sha256": "03cdfc575bf5e43c3abf409fc0cd4b941b7b0b1a5a9eef6f06a38db8d1594e07",
+          "size": 3541
+        }
+      }
+    },
+    {
       "version": "1.2.0",
       "date": "2026-12-27",
       "title": {
