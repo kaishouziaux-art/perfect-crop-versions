@@ -1,15 +1,39 @@
 # Perfect Crop
 
-Retouche d'image, affiches et formats liés, sans Internet et sans abonnement. Windows 10 et 11, 64 bits.
+Retouche d'image, affiches et formats liés, sans Internet et sans abonnement. Windows 10 et 11, 64 bits, et Mac.
 
-- **[Télécharger l'installateur](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.4.0-installateur-leger.zip)** (76 Mo, dans un zip). Il est léger : les polices
+### Sur Windows
+
+- **[Télécharger l'installateur](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.0-installateur-leger.zip)** (77 Mo, dans un zip). Il est léger : les polices
   supplémentaires arrivent avec la première mise à jour.
 - **Déjà installé ?** Les nouvelles versions arrivent dans le logiciel : menu du logo, « Actualités ».
 
 L'installateur n'a pas encore de certificat. Si Windows affiche « Windows a protégé votre ordinateur », choisissez « Informations
 complémentaires », puis « Exécuter quand même ».
 
+### Sur Mac, macOS 11 ou plus récent
+
+Première version, encore à l'essai.
+
+- **[Télécharger pour une puce Apple](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.0-mac-apple.dmg)** (75 Mo) : M1 et suivantes.
+- **[Télécharger pour un processeur Intel](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.0-mac-intel.dmg)** (80 Mo).
+- Lequel ? Menu Pomme, « À propos de ce Mac ».
+
+1. Ouvrez le fichier et glissez Perfect Crop dans Applications.
+2. Ouvrez-le depuis Applications. macOS dit qu'il n'a pas pu le vérifier : choisissez « Terminé », pas la corbeille.
+3. Dans Réglages Système, « Confidentialité et sécurité », tout en bas : « Ouvrir quand même », puis votre mot de passe.
+
+C'est à faire une seule fois ([ce qu'en dit Apple](https://support.apple.com/fr-fr/102445)). Les mises à jour arrivent ensuite dans le logiciel. Sous macOS 14
+ou plus ancien : clic droit sur Perfect Crop, puis « Ouvrir ».
+
 Cette page contient les versions prêtes à installer, pas le code du logiciel.
+
+### 1.5.0 · Perfect Crop arrive sur Mac
+
+- **Une vraie application Mac** : Pour les puces Apple et Intel : menus en haut de l’écran, gestes du pavé tactile, photos d’iPhone, et les mises à jour en un clic. Première version, encore à l’essai.
+- **« Plugins » devient « Effets »** : Le bouton du bas de l’écran porte enfin le bon nom. Rien d’autre ne change : les 609 effets sont au même endroit.
+- **Rien ne se perd** : Un travail récupéré après une panne ou une mise à jour demande toujours s’il faut l’enregistrer avant de se fermer, même sans l’avoir retouché.
+- **Corrigé** : Ctrl avec + ou − ne change plus que le zoom de l’image, jamais la taille de l’interface. Fermer depuis la barre des tâches, fenêtre réduite, pose bien la question.
 
 ### 1.4.0 · 105 plugins de plus, et des formes qui se transforment
 
@@ -46,15 +70,39 @@ Cette page contient les versions prêtes à installer, pas le code du logiciel.
 
 ---
 
-Photo editing, posters and linked formats, with no Internet and no subscription. Windows 10 and 11, 64-bit.
+Photo editing, posters and linked formats, with no Internet and no subscription. Windows 10 and 11, 64-bit, and Mac.
 
-- **[Download the installer](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.4.0-installateur-leger.zip)** (76 MB, in a zip). It is a light one: the extra fonts come
+### On Windows
+
+- **[Download the installer](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.0-installateur-leger.zip)** (77 MB, in a zip). It is a light one: the extra fonts come
   with the first update.
 - **Already installed?** New versions show up in the app: logo menu, "What's new".
 
 The installer has no certificate yet. If Windows shows "Windows protected your PC", choose "More info", then "Run anyway".
 
+### On a Mac, macOS 11 or later
+
+First version, still in testing.
+
+- **[Download for Apple silicon](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.0-mac-apple.dmg)** (75 MB): M1 and later.
+- **[Download for an Intel processor](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.0-mac-intel.dmg)** (80 MB).
+- Which one? Apple menu, "About This Mac".
+
+1. Open the file and drag Perfect Crop to Applications.
+2. Open it from Applications. macOS says it could not verify it: choose "Done", not the trash.
+3. In System Settings, "Privacy & Security", at the very bottom: "Open Anyway", then your password.
+
+You only do this once ([what Apple says](https://support.apple.com/en-us/102445)). Updates then show up in the app. On macOS 14 or earlier: right-click
+Perfect Crop, then "Open".
+
 This page holds the versions ready to install, not the source code.
+
+### 1.5.0 · Perfect Crop comes to the Mac
+
+- **A real Mac app**: For Apple silicon and Intel: menus at the top of the screen, trackpad gestures, iPhone photos, and one-click updates. First version, still in testing.
+- **“Plugins” is now “Effects”**: The button at the bottom of the screen finally has the right name. Nothing else changes: all 609 effects are in the same place.
+- **Nothing gets lost**: Work recovered after a crash or an update always asks to be saved before it closes, even if you have not touched it again.
+- **Fixed**: Ctrl with + or − now only zooms the image, never the interface. Closing from the taskbar while minimized asks before losing anything.
 
 ### 1.4.0 · 105 more plugins, and shapes that morph
 

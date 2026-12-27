@@ -3,6 +3,109 @@
   "page": "https://github.com/kaishouziaux-art/perfect-crop-versions",
   "posts": [
     {
+      "version": "1.5.0",
+      "date": "2026-12-27",
+      "title": {
+        "en": "Perfect Crop comes to the Mac",
+        "fr": "Perfect Crop arrive sur Mac",
+        "ja": "Perfect CropがMacに登場",
+        "ru": "Perfect Crop теперь и на Mac",
+        "zh": "Perfect Crop 登陆 Mac"
+      },
+      "points": [
+        {
+          "icon": "panel",
+          "name": {
+            "en": "A real Mac app",
+            "fr": "Une vraie application Mac",
+            "ja": "本物のMacアプリ",
+            "ru": "Настоящее приложение для Mac",
+            "zh": "真正的 Mac 应用"
+          },
+          "text": {
+            "en": "For Apple silicon and Intel: menus at the top of the screen, trackpad gestures, iPhone photos, and one-click updates. First version, still in testing.",
+            "fr": "Pour les puces Apple et Intel : menus en haut de l’écran, gestes du pavé tactile, photos d’iPhone, et les mises à jour en un clic. Première version, encore à l’essai.",
+            "ja": "AppleシリコンとIntelに対応。画面上部のメニュー、トラックパッドのジェスチャ、iPhoneの写真、ワンクリックの更新。最初のバージョンで、まだテスト中です。",
+            "ru": "Для чипов Apple и Intel: меню вверху экрана, жесты трекпада, фото с iPhone и обновления в один клик. Первая версия, она ещё тестируется.",
+            "zh": "支持 Apple 芯片和 Intel：屏幕顶部菜单、触控板手势、iPhone 照片，还有一键更新。这是首个版本，仍在测试中。"
+          }
+        },
+        {
+          "icon": "plug",
+          "name": {
+            "en": "“Plugins” is now “Effects”",
+            "fr": "« Plugins » devient « Effets »",
+            "ja": "「プラグイン」は「効果」に",
+            "ru": "«Плагины» теперь «Эффекты»",
+            "zh": "“插件”改名为“效果”"
+          },
+          "text": {
+            "en": "The button at the bottom of the screen finally has the right name. Nothing else changes: all 609 effects are in the same place.",
+            "fr": "Le bouton du bas de l’écran porte enfin le bon nom. Rien d’autre ne change : les 609 effets sont au même endroit.",
+            "ja": "画面の下のボタンが、わかりやすい名前になりました。609個の効果は、今までと同じ場所にあります。",
+            "ru": "Кнопка внизу экрана наконец называется правильно. Больше ничего не изменилось: все 609 эффектов на прежнем месте.",
+            "zh": "屏幕底部的按钮终于有了合适的名字。其他都没变：609 个效果还在原来的位置。"
+          }
+        },
+        {
+          "icon": "save",
+          "name": {
+            "en": "Nothing gets lost",
+            "fr": "Rien ne se perd",
+            "ja": "何も失われない",
+            "ru": "Ничего не теряется",
+            "zh": "什么都不会丢"
+          },
+          "text": {
+            "en": "Work recovered after a crash or an update always asks to be saved before it closes, even if you have not touched it again.",
+            "fr": "Un travail récupéré après une panne ou une mise à jour demande toujours s’il faut l’enregistrer avant de se fermer, même sans l’avoir retouché.",
+            "ja": "異常終了や更新のあとに復元した作業は、そのあと何も変えていなくても、閉じる前に必ず保存を確認します。",
+            "ru": "Работа, восстановленная после сбоя или обновления, всегда спрашивает о сохранении перед закрытием, даже если вы её больше не меняли.",
+            "zh": "崩溃或更新后恢复的作品，即使之后没有再改动，关闭前也一定会询问是否保存。"
+          }
+        },
+        {
+          "icon": "check",
+          "name": {
+            "en": "Fixed",
+            "fr": "Corrigé",
+            "ja": "修正",
+            "ru": "Исправлено",
+            "zh": "已修复"
+          },
+          "text": {
+            "en": "Ctrl with + or − now only zooms the image, never the interface. Closing from the taskbar while minimized asks before losing anything.",
+            "fr": "Ctrl avec + ou − ne change plus que le zoom de l’image, jamais la taille de l’interface. Fermer depuis la barre des tâches, fenêtre réduite, pose bien la question.",
+            "ja": "Ctrlと＋または－で変わるのは画像のズームだけになり、画面全体の大きさは変わりません。最小化中にタスクバーから閉じても、保存を確認します。",
+            "ru": "Ctrl с + или − теперь меняет только масштаб изображения, а не всего интерфейса. Закрытие свёрнутого окна с панели задач сначала спрашивает о сохранении.",
+            "zh": "Ctrl 加 + 或 − 现在只缩放图像，不再改变整个界面的大小。窗口最小化时从任务栏关闭，也会先询问是否保存。"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.5.0/1.5.0.webp",
+        "sha256": "59eea2f4f75997689f28bfe3493084ac83ce89901c5905f1608a2c5c163261a7",
+        "size": 12730
+      },
+      "builds": {
+        "macos-arm64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.5.0/fichiers-1.5.0-macos-arm64.json",
+          "sha256": "685f304b35c3930669a7c682315c055d4cc3b2d7570dacca7bf3dec9218c9d7d",
+          "size": 6220
+        },
+        "macos-x64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.5.0/fichiers-1.5.0-macos-x64.json",
+          "sha256": "28e0f16d2e5681eb53f2eb38cb602e503291e32a077525874f92042ccba6f29a",
+          "size": 6218
+        },
+        "windows-x64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.5.0/fichiers-1.5.0-windows-x64.json",
+          "sha256": "e9e4465d768454d5fb66a9ad940a7ff5a8adb12e1bf56a6f069bc631bb9d529d",
+          "size": 4107
+        }
+      }
+    },
+    {
       "version": "1.4.0",
       "date": "2026-12-27",
       "title": {
