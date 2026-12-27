@@ -3,6 +3,99 @@
   "page": "https://github.com/kaishouziaux-art/perfect-crop-versions",
   "posts": [
     {
+      "version": "1.2.0",
+      "date": "2026-12-27",
+      "title": {
+        "en": "Your artwork on real photos",
+        "fr": "Vos visuels sur de vraies photos",
+        "ja": "あなたのデザインを、本物の写真の上に",
+        "ru": "Ваш рисунок на настоящей фотографии",
+        "zh": "把您的设计放到真实照片上"
+      },
+      "points": [
+        {
+          "icon": "press",
+          "name": {
+            "en": "Print onto the photo",
+            "fr": "Imprimer sur la photo",
+            "ja": "写真にプリント",
+            "ru": "Напечатать на фото",
+            "zh": "印到照片上"
+          },
+          "text": {
+            "en": "Lay a logo, a text or a poster on a T-shirt, a wall or a mug: the artwork follows the folds and takes on the photo's light.",
+            "fr": "Posez un logo, un texte ou une affiche sur un tee-shirt, un mur ou une tasse : le visuel suit les plis et prend la lumière de la photo.",
+            "ja": "ロゴ、文字、ポスターをTシャツや壁、マグカップの上に置くと、デザインがしわに沿い、写真の光になじみます。",
+            "ru": "Положите логотип, текст или плакат на футболку, стену или кружку: рисунок ложится по складкам и принимает свет фотографии.",
+            "zh": "把标志、文字或海报放到T恤、墙面或杯子上，设计会顺着褶皱起伏，并融入照片的光线。"
+          }
+        },
+        {
+          "icon": "magnet",
+          "name": {
+            "en": "Fit to the surface",
+            "fr": "Caler sur la surface",
+            "ja": "面に合わせる",
+            "ru": "Подогнать к поверхности",
+            "zh": "贴合表面"
+          },
+          "text": {
+            "en": "One click finds the sign, screen or page under the artwork and sets its four corners in perspective.",
+            "fr": "Un clic trouve le panneau, l'écran ou la page sous le visuel, et pose ses quatre coins en perspective.",
+            "ja": "ワンクリックで、デザインの下にある看板や画面、ページを見つけ、遠近に合わせて四隅を置きます。",
+            "ru": "Один щелчок находит щит, экран или страницу под рисунком и расставляет его четыре угла в перспективе.",
+            "zh": "点一下，就能找到设计下方的广告牌、屏幕或书页，并按透视放好四个角。"
+          }
+        },
+        {
+          "icon": "mosaic",
+          "name": {
+            "en": "Images in a grid",
+            "fr": "Images en grille",
+            "ja": "画像をグリッドに配置",
+            "ru": "Изображения сеткой",
+            "zh": "图片排成网格"
+          },
+          "text": {
+            "en": "Drop several photos at once and they line up in a grid. Rows, gap and rounding can then be adjusted.",
+            "fr": "Déposez plusieurs photos d'un coup : elles se rangent en grille. Rangées, écart et arrondi se règlent ensuite.",
+            "ja": "写真をまとめてドロップすると、グリッドに並びます。段の数、間隔、角の丸みはあとから調整できます。",
+            "ru": "Перетащите сразу несколько фотографий, и они разложатся сеткой. Затем настройте ряды, отступ и скругление.",
+            "zh": "一次拖入多张照片，它们会自动排成网格。行数、间距和圆角随后都可以调整。"
+          }
+        },
+        {
+          "icon": "move",
+          "name": {
+            "en": "The right layer, right away",
+            "fr": "Le bon calque, tout de suite",
+            "ja": "目的のレイヤーがすぐ見つかる",
+            "ru": "Нужный слой сразу",
+            "zh": "马上找到要用的图层"
+          },
+          "text": {
+            "en": "Click a layer in the image and the list shows it at once. Drag it from anywhere inside its box.",
+            "fr": "Cliquez sur un calque dans l'image : la liste le montre aussitôt. Il se déplace depuis n'importe quel point de son cadre.",
+            "ja": "画像の上でレイヤーをクリックすると、一覧にすぐ表示されます。枠の中のどこからでも動かせます。",
+            "ru": "Щёлкните слой на изображении, и список сразу его покажет. Перетаскивать его можно за любую точку рамки.",
+            "zh": "在图像上点击图层，列表会立即显示它。在边框内的任意位置都可以拖动它。"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.2.0/1.2.0.webp",
+        "sha256": "ce78d0fcc51697daaa9f26afb309cace2e5f542ce3106282c5f428956d030212",
+        "size": 118442
+      },
+      "builds": {
+        "windows-x64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.2.0/fichiers-1.2.0-windows-x64.json",
+          "sha256": "2e8b6cecd214effe69033b021cff238614ce691e66c6c8731fede523ade9ce2a",
+          "size": 3256
+        }
+      }
+    },
+    {
       "version": "1.1.0",
       "date": "2026-12-27",
       "title": {
