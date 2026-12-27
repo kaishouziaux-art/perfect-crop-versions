@@ -1,101 +1,175 @@
+<img src="page/logiciel.webp" width="100%" alt="Perfect Crop, une affiche ouverte : les outils à gauche, les réglages et les calques à droite.">
+
 # Perfect Crop
 
-Retouche d'image, affiches et formats liés, sans Internet et sans abonnement. Windows 10 et 11, 64 bits, et Mac.
+**Retouche photo, affiches et design, dans un seul logiciel.** Sans Internet, sans compte et sans abonnement. En français, anglais, russe,
+japonais et chinois.
 
-### Sur Windows
+[Télécharger](#télécharger) · [Ce qu'il sait faire](#ce-quil-sait-faire) · [Nouveautés](#nouveautés) · [English](#english)
 
-- **[Télécharger l'installateur](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.0-installateur-leger.zip)** (77 Mo, dans un zip). Il est léger : les polices
-  supplémentaires arrivent avec la première mise à jour.
-- **Déjà installé ?** Les nouvelles versions arrivent dans le logiciel : menu du logo, « Actualités ».
+## Télécharger
 
-L'installateur n'a pas encore de certificat. Si Windows affiche « Windows a protégé votre ordinateur », choisissez « Informations
-complémentaires », puis « Exécuter quand même ».
+| Votre ordinateur | |
+|:--|:--|
+| **Windows 10 et 11**, 64 bits | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.1-installateur-leger.zip)** · 77 Mo |
+| **Mac, puce Apple** (M1 et suivantes), macOS 11 ou plus récent | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.1-mac-apple.dmg)** · 75 Mo |
+| **Mac, processeur Intel**, macOS 11 ou plus récent | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.1-mac-intel.dmg)** · 80 Mo |
 
-### Sur Mac, macOS 11 ou plus récent
+**Déjà installé ?** Les nouvelles versions arrivent dans le logiciel : menu du logo, « Actualités ».
 
-Première version, encore à l'essai.
+**Première ouverture sur Windows**
 
-- **[Télécharger pour une puce Apple](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.0-mac-apple.dmg)** (75 Mo) : M1 et suivantes.
-- **[Télécharger pour un processeur Intel](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.0-mac-intel.dmg)** (80 Mo).
-- Lequel ? Menu Pomme, « À propos de ce Mac ».
+1. Ouvrez le zip, puis l'installateur.
+2. Si Windows affiche « Windows a protégé votre ordinateur », choisissez « Informations complémentaires », puis « Exécuter quand même » :
+   l'installateur n'a pas encore de certificat.
+
+Il est léger : les polices supplémentaires arrivent avec la première mise à jour.
+
+**Première ouverture sur Mac** (première version, encore à l'essai)
 
 1. Ouvrez le fichier et glissez Perfect Crop dans Applications.
-2. Ouvrez-le depuis Applications. macOS dit qu'il n'a pas pu le vérifier : choisissez « Terminé », pas la corbeille.
-3. Dans Réglages Système, « Confidentialité et sécurité », tout en bas : « Ouvrir quand même », puis votre mot de passe.
+2. Ouvrez-le depuis Applications. macOS dit qu'il n'a pas pu le vérifier : choisissez « Terminé », pas la corbeille.
+3. Dans Réglages Système, « Confidentialité et sécurité », tout en bas : « Ouvrir quand même », puis votre mot de passe.
 
-C'est à faire une seule fois ([ce qu'en dit Apple](https://support.apple.com/fr-fr/102445)). Les mises à jour arrivent ensuite dans le logiciel. Sous macOS 14
-ou plus ancien : clic droit sur Perfect Crop, puis « Ouvrir ».
+C'est à faire une seule fois ([ce qu'en dit Apple](https://support.apple.com/fr-fr/102445)). Sous macOS 14 ou plus ancien : clic droit sur Perfect Crop, puis
+« Ouvrir ». Quelle puce ? Menu Pomme, « À propos de ce Mac ».
 
-Cette page contient les versions prêtes à installer, pas le code du logiciel.
+## Ce qu'il sait faire
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="page/or.webp" alt="" width="100%"><br>Détourer en un clic, changer de décor, déplacer les lampes, réparer à l'or.</td>
+<td width="50%" valign="top"><img src="page/dechirer.webp" alt="" width="100%"><br>Une affiche se déchire à la souris et montre les calques du dessous.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="page/formats.webp" alt="" width="100%"><br>Affiche, story, bannière et carré restent liés : on corrige une fois.</td>
+<td width="50%" valign="top"><img src="page/mosaique.webp" alt="" width="100%"><br>609 effets, 5 803 variantes, toujours modifiables.</td>
+</tr>
+</table>
+
+- **Détourer** une personne, un objet ou des cheveux en un clic, et affiner le contour.
+- **Faire disparaître** un objet : le fond se referme derrière lui.
+- **Décliner** un visuel dans tous ses formats, liés entre eux et modifiables un par un.
+- **Écrire et dessiner** : texte sur un tracé, formes vectorielles, plume, dégradés, styles de calque.
+- **Fabriquer ses propres effets** avec des blocs que l'on relie, en 2D, en 3D et en images animées.
+- **Ouvrir et rendre** RAW, PSD avec calques, TIFF, PDF, PNG, JPEG et WebP, jusqu'à 16 bits, en couleurs d'écran ou en quatre encres.
+- **Revenir** n'importe où dans l'historique, comparer avant et après, retrouver son travail après une panne.
+
+## Nouveautés
+
+### 1.5.1 · Export corrigé
+
+- **Toutes les tailles sortent justes** : Avec une taille différente de 100 %, l’image exportée sortait toute blanche ou transparente. Couleurs et transparence sont maintenant les bonnes, à toutes les tailles.
 
 ### 1.5.0 · Perfect Crop arrive sur Mac
 
-- **Une vraie application Mac** : Pour les puces Apple et Intel : menus en haut de l’écran, gestes du pavé tactile, photos d’iPhone, et les mises à jour en un clic. Première version, encore à l’essai.
-- **« Plugins » devient « Effets »** : Le bouton du bas de l’écran porte enfin le bon nom. Rien d’autre ne change : les 609 effets sont au même endroit.
-- **Rien ne se perd** : Un travail récupéré après une panne ou une mise à jour demande toujours s’il faut l’enregistrer avant de se fermer, même sans l’avoir retouché.
-- **Corrigé** : Ctrl avec + ou − ne change plus que le zoom de l’image, jamais la taille de l’interface. Fermer depuis la barre des tâches, fenêtre réduite, pose bien la question.
+- **Une vraie application Mac** : Pour les puces Apple et Intel : menus en haut de l’écran, gestes du pavé tactile, photos d’iPhone, et les mises à jour en un clic. Première version, encore à l’essai.
+- **« Plugins » devient « Effets »** : Le bouton du bas de l’écran porte enfin le bon nom. Rien d’autre ne change : les 609 effets sont au même endroit.
+- **Rien ne se perd** : Un travail récupéré après une panne ou une mise à jour demande toujours s’il faut l’enregistrer avant de se fermer, même sans l’avoir retouché.
+- **Corrigé** : Ctrl avec + ou − ne change plus que le zoom de l’image, jamais la taille de l’interface. Fermer depuis la barre des tâches, fenêtre réduite, pose bien la question.
+
+<details>
+<summary><b>Versions précédentes</b></summary>
 
 ### 1.4.0 · 105 plugins de plus, et des formes qui se transforment
 
-- **Lumière et effets** : Aura d'énergie, yeux laser, spirale de lumière, boule disco, neige posée, plongée sous l'eau, pellicule brûlée : l'effet trouve la personne tout seul.
-- **Titres et lettres** : Titre de jeu, graffiti, bruitage de BD, lettres en nuage ou en eau, écusson brodé, affichage digital, nuage de mots, monogramme.
-- **Jeux, réseaux et boutique** : Interface de jeu, écran de chargement, butin, icône d'objet, téléphone, publication, story, soldes, menu, carte de visite, planche de marque.
-- **Dessiné, fait main** : Dessin d'enfant, pastel gras, eau-forte, motifs griffonnés, marqueterie, tapisserie, tapis, crayons, bonbons, capsules et fleurs.
-- **Formes intermédiaires** : Choisissez deux formes ou deux textes, puis Ctrl+Alt+B : le logiciel dessine toutes les étapes entre les deux, avec leur couleur et leur rythme.
-- **Corrigé** : Le relief des lettres reste net sur les très grandes images, et un sujet détouré posé au bord d'une carte ne laisse plus de traînées.
+- **Lumière et effets** : Aura d'énergie, yeux laser, spirale de lumière, boule disco, neige posée, plongée sous l'eau, pellicule brûlée : l'effet trouve la personne tout seul.
+- **Titres et lettres** : Titre de jeu, graffiti, bruitage de BD, lettres en nuage ou en eau, écusson brodé, affichage digital, nuage de mots, monogramme.
+- **Jeux, réseaux et boutique** : Interface de jeu, écran de chargement, butin, icône d'objet, téléphone, publication, story, soldes, menu, carte de visite, planche de marque.
+- **Dessiné, fait main** : Dessin d'enfant, pastel gras, eau-forte, motifs griffonnés, marqueterie, tapisserie, tapis, crayons, bonbons, capsules et fleurs.
+- **Formes intermédiaires** : Choisissez deux formes ou deux textes, puis Ctrl+Alt+B : le logiciel dessine toutes les étapes entre les deux, avec leur couleur et leur rythme.
+- **Corrigé** : Le relief des lettres reste net sur les très grandes images, et un sujet détouré posé au bord d'une carte ne laisse plus de traînées.
 
 ### 1.3.0 · 110 nouveaux plugins
 
-- **Affiches et cartes** : Affiche de film ou de voyage, carte de joueur, jaquette de jeu, ticket, étiquette de prix, graphique : vos mots et votre photo se mettent en page tout seuls.
-- **Lettres et titres** : Un mot en flammes, en glace, en coulures, en ampoules, en dorure ou en lettres découpées, posé directement sur l'image.
-- **Dessiné, fait main** : Manga, estampe japonaise, carte à gratter, cubisme, boutons, dés, papier roulé, émail : la photo devient une œuvre.
-- **Outils pratiques** : Changer le ciel, révéler un vieux négatif, effacer un fond vert, nettoyer un scan, corriger les yeux rouges ou l'objectif.
-- **Motifs, paysages et matières** : Zellige, pied-de-poule, montagnes dans la brume, plan de ville, lave, carbone, pavés : 34 images réglables, créées à partir de rien.
+- **Affiches et cartes** : Affiche de film ou de voyage, carte de joueur, jaquette de jeu, ticket, étiquette de prix, graphique : vos mots et votre photo se mettent en page tout seuls.
+- **Lettres et titres** : Un mot en flammes, en glace, en coulures, en ampoules, en dorure ou en lettres découpées, posé directement sur l'image.
+- **Dessiné, fait main** : Manga, estampe japonaise, carte à gratter, cubisme, boutons, dés, papier roulé, émail : la photo devient une œuvre.
+- **Outils pratiques** : Changer le ciel, révéler un vieux négatif, effacer un fond vert, nettoyer un scan, corriger les yeux rouges ou l'objectif.
+- **Motifs, paysages et matières** : Zellige, pied-de-poule, montagnes dans la brume, plan de ville, lave, carbone, pavés : 34 images réglables, créées à partir de rien.
 
 ### 1.2.0 · Vos visuels sur de vraies photos
 
-- **Imprimer sur la photo** : Posez un logo, un texte ou une affiche sur un tee-shirt, un mur ou une tasse : le visuel suit les plis et prend la lumière de la photo.
-- **Caler sur la surface** : Un clic trouve le panneau, l'écran ou la page sous le visuel, et pose ses quatre coins en perspective.
-- **Images en grille** : Déposez plusieurs photos d'un coup : elles se rangent en grille. Rangées, écart et arrondi se règlent ensuite.
-- **Le bon calque, tout de suite** : Cliquez sur un calque dans l'image : la liste le montre aussitôt. Il se déplace depuis n'importe quel point de son cadre.
+- **Imprimer sur la photo** : Posez un logo, un texte ou une affiche sur un tee-shirt, un mur ou une tasse : le visuel suit les plis et prend la lumière de la photo.
+- **Caler sur la surface** : Un clic trouve le panneau, l'écran ou la page sous le visuel, et pose ses quatre coins en perspective.
+- **Images en grille** : Déposez plusieurs photos d'un coup : elles se rangent en grille. Rangées, écart et arrondi se règlent ensuite.
+- **Le bon calque, tout de suite** : Cliquez sur un calque dans l'image : la liste le montre aussitôt. Il se déplace depuis n'importe quel point de son cadre.
 
 ### 1.1.0 · L'affiche à déchirer, et les nouveautés dans le logiciel
 
-- **Affiche à déchirer** : Collez un calque comme une affiche froissée, puis tirez dessus à la souris : le papier se replie, s'enroule ou s'arrache, et l'image du dessous apparaît.
-- **Ombre, reflet et couleurs de la scène** : Un objet détouré prend la lumière et les couleurs de la photo, pose son ombre au sol et s'y reflète.
-- **Lampes mobiles** : Trois lampes à déplacer sur l'image pour rééclairer une photo.
-- **Avant et après** : La touche Y compare avec l'image de départ. Une image « avant et après » se crée en un clic.
-- **Film de création** : Vos étapes deviennent une petite animation à partager.
-- **Actualités** : Les nouvelles versions arrivent ici et s'installent en un clic. Votre travail se rouvre tout seul.
+- **Affiche à déchirer** : Collez un calque comme une affiche froissée, puis tirez dessus à la souris : le papier se replie, s'enroule ou s'arrache, et l'image du dessous apparaît.
+- **Ombre, reflet et couleurs de la scène** : Un objet détouré prend la lumière et les couleurs de la photo, pose son ombre au sol et s'y reflète.
+- **Lampes mobiles** : Trois lampes à déplacer sur l'image pour rééclairer une photo.
+- **Avant et après** : La touche Y compare avec l'image de départ. Une image « avant et après » se crée en un clic.
+- **Film de création** : Vos étapes deviennent une petite animation à partager.
+- **Actualités** : Les nouvelles versions arrivent ici et s'installent en un clic. Votre travail se rouvre tout seul.
+
+</details>
+
+Cette page contient les versions prêtes à installer, pas le code du logiciel. Images : le logiciel, avec des photos du domaine public du
+Cleveland Museum of Art (CC0).
 
 ---
 
-Photo editing, posters and linked formats, with no Internet and no subscription. Windows 10 and 11, 64-bit, and Mac.
+# English
 
-### On Windows
+**Photo editing, posters and design, in a single app.** No Internet, no account, no subscription. In English, French, Russian, Japanese and
+Chinese.
 
-- **[Download the installer](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.0-installateur-leger.zip)** (77 MB, in a zip). It is a light one: the extra fonts come
-  with the first update.
-- **Already installed?** New versions show up in the app: logo menu, "What's new".
+[Download](#download) · [What it does](#what-it-does) · [What's new](#whats-new) · [Français](#perfect-crop)
 
-The installer has no certificate yet. If Windows shows "Windows protected your PC", choose "More info", then "Run anyway".
+## Download
 
-### On a Mac, macOS 11 or later
+| Your computer | |
+|:--|:--|
+| **Windows 10 and 11**, 64-bit | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.1-installateur-leger.zip)** · 77 MB |
+| **Mac, Apple silicon** (M1 and later), macOS 11 or later | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.1-mac-apple.dmg)** · 75 MB |
+| **Mac, Intel processor**, macOS 11 or later | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.1-mac-intel.dmg)** · 80 MB |
 
-First version, still in testing.
+**Already installed?** New versions show up in the app: logo menu, "What's new".
 
-- **[Download for Apple silicon](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.0-mac-apple.dmg)** (75 MB): M1 and later.
-- **[Download for an Intel processor](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.0-mac-intel.dmg)** (80 MB).
-- Which one? Apple menu, "About This Mac".
+**First launch on Windows**
+
+1. Open the zip, then the installer.
+2. If Windows shows "Windows protected your PC", choose "More info", then "Run anyway": the installer has no certificate yet.
+
+It is a light one: the extra fonts come with the first update.
+
+**First launch on a Mac** (first version, still in testing)
 
 1. Open the file and drag Perfect Crop to Applications.
 2. Open it from Applications. macOS says it could not verify it: choose "Done", not the trash.
 3. In System Settings, "Privacy & Security", at the very bottom: "Open Anyway", then your password.
 
-You only do this once ([what Apple says](https://support.apple.com/en-us/102445)). Updates then show up in the app. On macOS 14 or earlier: right-click
-Perfect Crop, then "Open".
+You only do this once ([what Apple says](https://support.apple.com/en-us/102445)). On macOS 14 or earlier: right-click Perfect Crop, then "Open". Which chip?
+Apple menu, "About This Mac".
 
-This page holds the versions ready to install, not the source code.
+## What it does
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="page/or.webp" alt="" width="100%"><br>One-click cutout, a new backdrop, movable lamps, gold repair.</td>
+<td width="50%" valign="top"><img src="page/dechirer.webp" alt="" width="100%"><br>Tear a poster with the mouse to reveal the layers underneath.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="page/formats.webp" alt="" width="100%"><br>Poster, story, banner and square stay linked: fix it once.</td>
+<td width="50%" valign="top"><img src="page/mosaique.webp" alt="" width="100%"><br>609 effects, 5,803 variants, always editable.</td>
+</tr>
+</table>
+
+- **Cut out** a person, an object or hair in one click, then refine the edge.
+- **Remove** an object: the background closes up behind it.
+- **Adapt** a design to every format, all linked and still editable one by one.
+- **Write and draw**: text on a path, vector shapes, pen, gradients, layer styles.
+- **Build your own effects** by wiring blocks together, in 2D, in 3D and as animated images.
+- **Open and save** RAW, layered PSD, TIFF, PDF, PNG, JPEG and WebP, up to 16-bit, in screen colors or four inks.
+- **Go back** anywhere in the history, compare before and after, recover your work after a crash.
+
+## What's new
+
+### 1.5.1 · Export fixed
+
+- **Every size now comes out right**: When the size was not 100%, the exported image came out all white or transparent. Colors and transparency are now right at every size.
 
 ### 1.5.0 · Perfect Crop comes to the Mac
 
@@ -103,6 +177,9 @@ This page holds the versions ready to install, not the source code.
 - **“Plugins” is now “Effects”**: The button at the bottom of the screen finally has the right name. Nothing else changes: all 609 effects are in the same place.
 - **Nothing gets lost**: Work recovered after a crash or an update always asks to be saved before it closes, even if you have not touched it again.
 - **Fixed**: Ctrl with + or − now only zooms the image, never the interface. Closing from the taskbar while minimized asks before losing anything.
+
+<details>
+<summary><b>Earlier versions</b></summary>
 
 ### 1.4.0 · 105 more plugins, and shapes that morph
 
@@ -136,3 +213,8 @@ This page holds the versions ready to install, not the source code.
 - **Before and after**: The Y key compares with the starting image. A “before and after” picture is made in one click.
 - **Making-of film**: Your steps become a short animation to share.
 - **What's new**: New versions show up here and install in one click. Your work reopens by itself.
+
+</details>
+
+This page holds the versions ready to install, not the source code. Pictures: the app itself, with public-domain photos from the Cleveland
+Museum of Art (CC0).

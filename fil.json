@@ -3,6 +3,53 @@
   "page": "https://github.com/kaishouziaux-art/perfect-crop-versions",
   "posts": [
     {
+      "version": "1.5.1",
+      "date": "2026-12-27",
+      "title": {
+        "en": "Export fixed",
+        "fr": "Export corrigé",
+        "ja": "書き出しを修正",
+        "ru": "Экспорт исправлен",
+        "zh": "导出问题已修复"
+      },
+      "points": [
+        {
+          "icon": "export",
+          "name": {
+            "en": "Every size now comes out right",
+            "fr": "Toutes les tailles sortent justes",
+            "ja": "どのサイズでも正しく書き出し",
+            "ru": "Любой размер сохраняется верно",
+            "zh": "任何尺寸都能正确导出"
+          },
+          "text": {
+            "en": "When the size was not 100%, the exported image came out all white or transparent. Colors and transparency are now right at every size.",
+            "fr": "Avec une taille différente de 100 %, l’image exportée sortait toute blanche ou transparente. Couleurs et transparence sont maintenant les bonnes, à toutes les tailles.",
+            "ja": "サイズが100%以外のとき、書き出した画像が真っ白または透明になっていました。どのサイズでも、色と透明度が正しくなりました。",
+            "ru": "Если размер отличался от 100 %, изображение сохранялось полностью белым или прозрачным. Теперь цвета и прозрачность верны при любом размере.",
+            "zh": "尺寸不是 100% 时，导出的图像会全白或全透明。现在任何尺寸的颜色和透明度都正确。"
+          }
+        }
+      ],
+      "builds": {
+        "macos-arm64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.5.1/fichiers-1.5.1-macos-arm64.json",
+          "sha256": "db248d6c4f38d6e737cc108007fa02b8fd96e2cc99791f8e7dc117f6c9dee02c",
+          "size": 6544
+        },
+        "macos-x64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.5.1/fichiers-1.5.1-macos-x64.json",
+          "sha256": "89b383ce4918ecc44fa7c405fb7c87e685a50d6972f3b4c4a8c4553f091dbbcf",
+          "size": 6541
+        },
+        "windows-x64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.5.1/fichiers-1.5.1-windows-x64.json",
+          "sha256": "f34f022f920c1906662dc4c02cb4dd8063f350694195d72ea6a7616acb83056f",
+          "size": 4106
+        }
+      }
+    },
+    {
       "version": "1.5.0",
       "date": "2026-12-27",
       "title": {
