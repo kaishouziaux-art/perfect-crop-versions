@@ -1,0 +1,22 @@
+# Le paquet de la boutique Microsoft, essayé sur un vrai Windows.
+name: essai-boutique
+on:
+  push:
+    branches: [essais-boutique]
+permissions:
+  contents: write
+jobs:
+  essai:
+    runs-on: windows-2025
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - shell: powershell
+        run: ./boutique/boutique.ps1
+        timeout-minutes: 28
+      - if: always()
+        shell: bash
+        env:
+          JETON: ${{ github.token }}
+          MACHINE: boutique
+        run: bash essai/rendre.sh
