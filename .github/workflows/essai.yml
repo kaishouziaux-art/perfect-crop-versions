@@ -10,12 +10,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mac: [macos-15-intel, macos-26-intel, macos-15, macos-26]
+        mac: [macos-26-intel, macos-15-intel, macos-26, macos-15]
     runs-on: ${{ matrix.mac }}
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - run: bash essai/essai.sh
+      - run: bash essai/temoin.sh
         timeout-minutes: 18
       - if: always()
         env:
