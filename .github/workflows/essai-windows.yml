@@ -1,0 +1,26 @@
+# Essaie Perfect Crop sur de vrais Windows : téléchargement, antivirus, alerte de premier lancement, installation, démarrage.
+name: essai-windows
+on:
+  push:
+    branches: [essais-windows]
+permissions:
+  contents: write
+jobs:
+  essai:
+    strategy:
+      fail-fast: false
+      matrix:
+        machine: [windows-2025, windows-11-arm, windows-2022]
+    runs-on: ${{ matrix.machine }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - shell: powershell
+        run: ./essai/essai.ps1
+        timeout-minutes: 22
+      - if: always()
+        shell: bash
+        env:
+          JETON: ${{ github.token }}
+          MACHINE: ${{ matrix.machine }}
+        run: bash essai/rendre.sh
