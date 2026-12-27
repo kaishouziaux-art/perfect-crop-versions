@@ -2,7 +2,7 @@
 
 Retouche d'image, affiches et formats liés, sans Internet et sans abonnement. Windows 10 et 11, 64 bits.
 
-- **[Télécharger l'installateur](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.3.0-installateur-leger.zip)** (75 Mo, dans un zip). Il est léger : les polices
+- **[Télécharger l'installateur](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.4.0-installateur-leger.zip)** (76 Mo, dans un zip). Il est léger : les polices
   supplémentaires arrivent avec la première mise à jour.
 - **Déjà installé ?** Les nouvelles versions arrivent dans le logiciel : menu du logo, « Actualités ».
 
@@ -10,6 +10,15 @@ L'installateur n'a pas encore de certificat. Si Windows affiche « Windows a pro
 complémentaires », puis « Exécuter quand même ».
 
 Cette page contient les versions prêtes à installer, pas le code du logiciel.
+
+### 1.4.0 · 105 plugins de plus, et des formes qui se transforment
+
+- **Lumière et effets** : Aura d'énergie, yeux laser, spirale de lumière, boule disco, neige posée, plongée sous l'eau, pellicule brûlée : l'effet trouve la personne tout seul.
+- **Titres et lettres** : Titre de jeu, graffiti, bruitage de BD, lettres en nuage ou en eau, écusson brodé, affichage digital, nuage de mots, monogramme.
+- **Jeux, réseaux et boutique** : Interface de jeu, écran de chargement, butin, icône d'objet, téléphone, publication, story, soldes, menu, carte de visite, planche de marque.
+- **Dessiné, fait main** : Dessin d'enfant, pastel gras, eau-forte, motifs griffonnés, marqueterie, tapisserie, tapis, crayons, bonbons, capsules et fleurs.
+- **Formes intermédiaires** : Choisissez deux formes ou deux textes, puis Ctrl+Alt+B : le logiciel dessine toutes les étapes entre les deux, avec leur couleur et leur rythme.
+- **Corrigé** : Le relief des lettres reste net sur les très grandes images, et un sujet détouré posé au bord d'une carte ne laisse plus de traînées.
 
 ### 1.3.0 · 110 nouveaux plugins
 
@@ -39,13 +48,22 @@ Cette page contient les versions prêtes à installer, pas le code du logiciel.
 
 Photo editing, posters and linked formats, with no Internet and no subscription. Windows 10 and 11, 64-bit.
 
-- **[Download the installer](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.3.0-installateur-leger.zip)** (75 MB, in a zip). It is a light one: the extra fonts come
+- **[Download the installer](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.4.0-installateur-leger.zip)** (76 MB, in a zip). It is a light one: the extra fonts come
   with the first update.
 - **Already installed?** New versions show up in the app: logo menu, "What's new".
 
 The installer has no certificate yet. If Windows shows "Windows protected your PC", choose "More info", then "Run anyway".
 
 This page holds the versions ready to install, not the source code.
+
+### 1.4.0 · 105 more plugins, and shapes that morph
+
+- **Light and effects**: Energy aura, laser eyes, light swirl, disco ball, settled snow, underwater dive, film burn: the effect finds the person by itself.
+- **Titles and letters**: Game title, graffiti, comic sound effect, cloud or water letters, embroidered patch, digital display, word cloud, monogram.
+- **Games, social and shop**: Game HUD, loading screen, loot, item icon, phone, post, story, sale, menu, business card, brand board.
+- **Drawn and handmade**: Kid's drawing, oil pastel, etching, doodles, wood marquetry, tapestry, rug, pencils, candies, bottle caps and flowers.
+- **In-between shapes**: Select two shapes or two texts, then press Ctrl+Alt+B: the app draws every step between them, with their color and pace.
+- **Fixed**: The relief of letters stays crisp on very large images, and a cut-out subject placed at the edge of a card no longer leaves streaks.
 
 ### 1.3.0 · 110 new plugins
 

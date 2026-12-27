@@ -3,6 +3,133 @@
   "page": "https://github.com/kaishouziaux-art/perfect-crop-versions",
   "posts": [
     {
+      "version": "1.4.0",
+      "date": "2026-12-27",
+      "title": {
+        "en": "105 more plugins, and shapes that morph",
+        "fr": "105 plugins de plus, et des formes qui se transforment",
+        "ja": "プラグインがさらに105個、変化する図形も",
+        "ru": "Ещё 105 плагинов и фигуры, которые превращаются",
+        "zh": "再增105个插件，图形还能渐变"
+      },
+      "points": [
+        {
+          "icon": "sun",
+          "name": {
+            "en": "Light and effects",
+            "fr": "Lumière et effets",
+            "ja": "光とエフェクト",
+            "ru": "Свет и эффекты",
+            "zh": "光线与效果"
+          },
+          "text": {
+            "en": "Energy aura, laser eyes, light swirl, disco ball, settled snow, underwater dive, film burn: the effect finds the person by itself.",
+            "fr": "Aura d'énergie, yeux laser, spirale de lumière, boule disco, neige posée, plongée sous l'eau, pellicule brûlée : l'effet trouve la personne tout seul.",
+            "ja": "エネルギーのオーラ、レーザーの目、光の渦、ミラーボール、積もる雪、水中、燃えるフィルム。人物は自動で見つかります。",
+            "ru": "Энергетическая аура, лазерные глаза, вихрь света, диско-шар, снег, подводный мир, горящая плёнка: эффект сам находит человека.",
+            "zh": "能量光环、激光眼、光之漩涡、迪斯科球、积雪、水下世界、烧焦胶片：效果会自动找到人物。"
+          }
+        },
+        {
+          "icon": "letters",
+          "name": {
+            "en": "Titles and letters",
+            "fr": "Titres et lettres",
+            "ja": "タイトルと文字",
+            "ru": "Заголовки и буквы",
+            "zh": "标题与字母"
+          },
+          "text": {
+            "en": "Game title, graffiti, comic sound effect, cloud or water letters, embroidered patch, digital display, word cloud, monogram.",
+            "fr": "Titre de jeu, graffiti, bruitage de BD, lettres en nuage ou en eau, écusson brodé, affichage digital, nuage de mots, monogramme.",
+            "ja": "ゲームタイトル、グラフィティ、漫画の効果音、雲や水の文字、刺繍ワッペン、デジタル表示、ワードクラウド、モノグラム。",
+            "ru": "Заголовок игры, граффити, звук из комикса, буквы из облаков и воды, нашивка, электронное табло, облако слов, монограмма.",
+            "zh": "游戏标题、涂鸦字、漫画音效、云朵字与水滴字、刺绣徽章、数字显示屏、词云、花押字。"
+          }
+        },
+        {
+          "icon": "cards",
+          "name": {
+            "en": "Games, social and shop",
+            "fr": "Jeux, réseaux et boutique",
+            "ja": "ゲーム、SNS、ショップ",
+            "ru": "Игры, соцсети и магазин",
+            "zh": "游戏、社交与商店"
+          },
+          "text": {
+            "en": "Game HUD, loading screen, loot, item icon, phone, post, story, sale, menu, business card, brand board.",
+            "fr": "Interface de jeu, écran de chargement, butin, icône d'objet, téléphone, publication, story, soldes, menu, carte de visite, planche de marque.",
+            "ja": "ゲーム画面、ロード画面、戦利品、アイテムアイコン、スマホ、投稿、ストーリー、セール、メニュー、名刺、ブランドボード。",
+            "ru": "Игровой интерфейс, экран загрузки, добыча, иконка предмета, телефон, пост, история, распродажа, меню, визитка, бренд-борд.",
+            "zh": "游戏界面、加载画面、战利品、道具图标、手机、帖子、快拍、促销、菜单、名片、品牌展示板。"
+          }
+        },
+        {
+          "icon": "brush",
+          "name": {
+            "en": "Drawn and handmade",
+            "fr": "Dessiné, fait main",
+            "ja": "描く、手で作る",
+            "ru": "Нарисовано и сделано руками",
+            "zh": "手绘与手作"
+          },
+          "text": {
+            "en": "Kid's drawing, oil pastel, etching, doodles, wood marquetry, tapestry, rug, pencils, candies, bottle caps and flowers.",
+            "fr": "Dessin d'enfant, pastel gras, eau-forte, motifs griffonnés, marqueterie, tapisserie, tapis, crayons, bonbons, capsules et fleurs.",
+            "ja": "子どもの絵、オイルパステル、エッチング、落書き模様、寄木細工、タペストリー、ラグ、鉛筆、キャンディ、王冠、花。",
+            "ru": "Детский рисунок, масляная пастель, офорт, дудлы, маркетри, гобелен, ковёр, карандаши, конфеты, крышки и цветы.",
+            "zh": "儿童画、油画棒、蚀刻画、涂鸦花纹、木镶嵌、挂毯、地毯、铅笔、糖果、瓶盖与花朵。"
+          }
+        },
+        {
+          "icon": "shapes",
+          "name": {
+            "en": "In-between shapes",
+            "fr": "Formes intermédiaires",
+            "ja": "中間シェイプ",
+            "ru": "Промежуточные фигуры",
+            "zh": "过渡形状"
+          },
+          "text": {
+            "en": "Select two shapes or two texts, then press Ctrl+Alt+B: the app draws every step between them, with their color and pace.",
+            "fr": "Choisissez deux formes ou deux textes, puis Ctrl+Alt+B : le logiciel dessine toutes les étapes entre les deux, avec leur couleur et leur rythme.",
+            "ja": "図形やテキストを2つ選んでCtrl+Alt+B。色と緩急をつけて、間のすべての段階を描きます。",
+            "ru": "Выберите две фигуры или два текста и нажмите Ctrl+Alt+B: программа нарисует все шаги между ними, с цветом и ритмом.",
+            "zh": "选中两个图形或两段文字，按 Ctrl+Alt+B：软件会画出两者之间的每一步，颜色和节奏都可调。"
+          }
+        },
+        {
+          "icon": "check",
+          "name": {
+            "en": "Fixed",
+            "fr": "Corrigé",
+            "ja": "修正",
+            "ru": "Исправлено",
+            "zh": "已修复"
+          },
+          "text": {
+            "en": "The relief of letters stays crisp on very large images, and a cut-out subject placed at the edge of a card no longer leaves streaks.",
+            "fr": "Le relief des lettres reste net sur les très grandes images, et un sujet détouré posé au bord d'une carte ne laisse plus de traînées.",
+            "ja": "とても大きな画像でも文字の立体感がくっきり残り、カードの端に置いた切り抜きの被写体から筋が出なくなりました。",
+            "ru": "Рельеф букв остаётся чётким на очень больших изображениях, а вырезанный объект у края карточки больше не оставляет полос.",
+            "zh": "在很大的图像上，字母的立体感依然清晰；抠出的主体放在卡片边缘时，不再留下拖痕。"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.4.0/1.4.0.webp",
+        "sha256": "6241dca79aa05763b07cd7480e0e921437254011e5a0d7fa21f948a6285f618c",
+        "size": 180382
+      },
+      "builds": {
+        "windows-x64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.4.0/fichiers-1.4.0-windows-x64.json",
+          "sha256": "8fc05b3de1edeb6459baecc65e22a86d64d845c098755c5f3f0327c07cc00f0f",
+          "size": 3828
+        }
+      }
+    },
+    {
       "version": "1.3.0",
       "date": "2026-12-27",
       "title": {
