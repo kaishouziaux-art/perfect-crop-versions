@@ -11,9 +11,9 @@ japonais et chinois.
 
 | Votre ordinateur | |
 |:--|:--|
-| **Windows 10 et 11**, 64 bits | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.1-installateur-leger.zip)** · 77 Mo |
-| **Mac, puce Apple** (M1 et suivantes), macOS 11 ou plus récent | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.1-mac-apple.dmg)** · 75 Mo |
-| **Mac, processeur Intel**, macOS 11 ou plus récent | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.1-mac-intel.dmg)** · 80 Mo |
+| **Windows 10 et 11**, 64 bits | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.6.0-installateur-leger.zip)** · 78 Mo |
+| **Mac, puce Apple** (M1 et suivantes), macOS 11 ou plus récent | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.6.0-mac-apple.dmg)** · 76 Mo |
+| **Mac, processeur Intel**, macOS 11 ou plus récent | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.6.0-mac-intel.dmg)** · 80 Mo |
 
 **Déjà installé ?** Les nouvelles versions arrivent dans le logiciel : menu du logo, « Actualités ».
 
@@ -57,9 +57,20 @@ C'est à faire une seule fois ([ce qu'en dit Apple](https://support.apple.com/fr
 
 ## Nouveautés
 
+### 1.6.0 · Des réglages pour tout
+
+- **Plus de 230 réglages** : Outils, texte, couleurs, clavier, fichiers, vitesse, effets, blocs, détourage… Chacun a son explication, une recherche les trouve tous, et Ctrl+K aussi.
+- **Des profils, et tout s'annule** : Un profil règle tout d'un coup, « Annuler » revient en arrière, et vos réglages s'enregistrent dans un fichier pour un autre ordinateur.
+- **Règles, grille et colonnes** : Ctrl+R montre les règles autour de l'image. La grille, les colonnes et les repères se règlent, et attirent ce que l'on déplace.
+- **Plus sûr** : Un lot ne remplace plus jamais un fichier sans demander. Deux enregistrements ne se croisent plus. Les derniers documents se rouvrent bien.
+- **Effets 3D plus rapides** : Les textes et objets en 3D se calculent plus vite. Le voile de soie va presque trois fois plus vite, à la même qualité.
+
 ### 1.5.1 · Export corrigé
 
 - **Toutes les tailles sortent justes** : Avec une taille différente de 100 %, l’image exportée sortait toute blanche ou transparente. Couleurs et transparence sont maintenant les bonnes, à toutes les tailles.
+
+<details>
+<summary><b>Versions précédentes</b></summary>
 
 ### 1.5.0 · Perfect Crop arrive sur Mac
 
@@ -67,9 +78,6 @@ C'est à faire une seule fois ([ce qu'en dit Apple](https://support.apple.com/fr
 - **« Plugins » devient « Effets »** : Le bouton du bas de l’écran porte enfin le bon nom. Rien d’autre ne change : les 609 effets sont au même endroit.
 - **Rien ne se perd** : Un travail récupéré après une panne ou une mise à jour demande toujours s’il faut l’enregistrer avant de se fermer, même sans l’avoir retouché.
 - **Corrigé** : Ctrl avec + ou − ne change plus que le zoom de l’image, jamais la taille de l’interface. Fermer depuis la barre des tâches, fenêtre réduite, pose bien la question.
-
-<details>
-<summary><b>Versions précédentes</b></summary>
 
 ### 1.4.0 · 105 plugins de plus, et des formes qui se transforment
 
@@ -122,9 +130,9 @@ Chinese.
 
 | Your computer | |
 |:--|:--|
-| **Windows 10 and 11**, 64-bit | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.1-installateur-leger.zip)** · 77 MB |
-| **Mac, Apple silicon** (M1 and later), macOS 11 or later | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.1-mac-apple.dmg)** · 75 MB |
-| **Mac, Intel processor**, macOS 11 or later | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.5.1-mac-intel.dmg)** · 80 MB |
+| **Windows 10 and 11**, 64-bit | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.6.0-installateur-leger.zip)** · 78 MB |
+| **Mac, Apple silicon** (M1 and later), macOS 11 or later | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.6.0-mac-apple.dmg)** · 76 MB |
+| **Mac, Intel processor**, macOS 11 or later | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.6.0-mac-intel.dmg)** · 80 MB |
 
 **Already installed?** New versions show up in the app: logo menu, "What's new".
 
@@ -167,9 +175,20 @@ Apple menu, "About This Mac".
 
 ## What's new
 
+### 1.6.0 · Settings for everything
+
+- **More than 230 settings**: Tools, text, colors, keyboard, files, speed, effects, nodes, cutouts… Each one is explained, one search finds them all, and so does Ctrl+K.
+- **Profiles, and everything can be undone**: A profile sets everything at once, “Undo” takes you back, and your settings can be saved to a file for another computer.
+- **Rulers, grid and columns**: Ctrl+R shows rulers around the image. The grid, columns and guides can be set, and they attract what you move.
+- **Safer**: A batch never replaces a file without asking. Two saves can no longer overlap. Your last documents reopen properly.
+- **Faster 3D effects**: 3D text and objects render faster. Silk veil is nearly three times as fast, at the same quality.
+
 ### 1.5.1 · Export fixed
 
 - **Every size now comes out right**: When the size was not 100%, the exported image came out all white or transparent. Colors and transparency are now right at every size.
+
+<details>
+<summary><b>Earlier versions</b></summary>
 
 ### 1.5.0 · Perfect Crop comes to the Mac
 
@@ -177,9 +196,6 @@ Apple menu, "About This Mac".
 - **“Plugins” is now “Effects”**: The button at the bottom of the screen finally has the right name. Nothing else changes: all 609 effects are in the same place.
 - **Nothing gets lost**: Work recovered after a crash or an update always asks to be saved before it closes, even if you have not touched it again.
 - **Fixed**: Ctrl with + or − now only zooms the image, never the interface. Closing from the taskbar while minimized asks before losing anything.
-
-<details>
-<summary><b>Earlier versions</b></summary>
 
 ### 1.4.0 · 105 more plugins, and shapes that morph
 

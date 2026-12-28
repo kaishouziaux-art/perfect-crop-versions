@@ -3,6 +3,126 @@
   "page": "https://github.com/kaishouziaux-art/perfect-crop-versions",
   "posts": [
     {
+      "version": "1.6.0",
+      "date": "2026-12-28",
+      "title": {
+        "en": "Settings for everything",
+        "fr": "Des réglages pour tout",
+        "ja": "すべてを思いどおりに設定",
+        "ru": "Настройки для всего",
+        "zh": "一切皆可设置"
+      },
+      "points": [
+        {
+          "icon": "adjust",
+          "name": {
+            "en": "More than 230 settings",
+            "fr": "Plus de 230 réglages",
+            "ja": "230以上の設定",
+            "ru": "Более 230 настроек",
+            "zh": "230 多项设置"
+          },
+          "text": {
+            "en": "Tools, text, colors, keyboard, files, speed, effects, nodes, cutouts… Each one is explained, one search finds them all, and so does Ctrl+K.",
+            "fr": "Outils, texte, couleurs, clavier, fichiers, vitesse, effets, blocs, détourage… Chacun a son explication, une recherche les trouve tous, et Ctrl+K aussi.",
+            "ja": "ツール、テキスト、カラー、キーボード、ファイル、速度、効果、ノード、切り抜き…。どの設定にも説明があり、検索ひとつで見つかります。Ctrl+Kからも探せます。",
+            "ru": "Инструменты, текст, цвета, клавиатура, файлы, скорость, эффекты, узлы, вырезание… Каждая настройка объяснена, и все они находятся поиском, в том числе через Ctrl+K.",
+            "zh": "工具、文字、颜色、键盘、文件、速度、效果、节点、抠图……每一项都有说明，搜索即可找到，按 Ctrl+K 也行。"
+          }
+        },
+        {
+          "icon": "looks",
+          "name": {
+            "en": "Profiles, and everything can be undone",
+            "fr": "Des profils, et tout s'annule",
+            "ja": "プロファイルと取り消し",
+            "ru": "Профили, и всё можно отменить",
+            "zh": "配置方案，随时可撤销"
+          },
+          "text": {
+            "en": "A profile sets everything at once, “Undo” takes you back, and your settings can be saved to a file for another computer.",
+            "fr": "Un profil règle tout d'un coup, « Annuler » revient en arrière, et vos réglages s'enregistrent dans un fichier pour un autre ordinateur.",
+            "ja": "プロファイルでまとめて設定し、「取り消し」で元に戻せます。設定はファイルに保存して、別のパソコンで使えます。",
+            "ru": "Профиль настраивает всё сразу, «Отменить» возвращает назад, а свои настройки можно сохранить в файл для другого компьютера.",
+            "zh": "配置方案一次设好全部，“撤销”即可还原，还能把设置存成文件，带到另一台电脑上。"
+          }
+        },
+        {
+          "icon": "ruler",
+          "name": {
+            "en": "Rulers, grid and columns",
+            "fr": "Règles, grille et colonnes",
+            "ja": "定規、グリッド、段組み",
+            "ru": "Линейки, сетка и колонки",
+            "zh": "标尺、网格和分栏"
+          },
+          "text": {
+            "en": "Ctrl+R shows rulers around the image. The grid, columns and guides can be set, and they attract what you move.",
+            "fr": "Ctrl+R montre les règles autour de l'image. La grille, les colonnes et les repères se règlent, et attirent ce que l'on déplace.",
+            "ja": "Ctrl+Rで画像のまわりに定規を表示。グリッド、段組み、ガイドは細かく設定でき、動かすものを引き寄せます。",
+            "ru": "Ctrl+R показывает линейки вокруг изображения. Сетка, колонки и направляющие настраиваются и притягивают то, что вы двигаете.",
+            "zh": "按 Ctrl+R 在图像四周显示标尺。网格、分栏和参考线都可设置，移动对象时会自动吸附。"
+          }
+        },
+        {
+          "icon": "save",
+          "name": {
+            "en": "Safer",
+            "fr": "Plus sûr",
+            "ja": "より安全に",
+            "ru": "Надёжнее",
+            "zh": "更安全"
+          },
+          "text": {
+            "en": "A batch never replaces a file without asking. Two saves can no longer overlap. Your last documents reopen properly.",
+            "fr": "Un lot ne remplace plus jamais un fichier sans demander. Deux enregistrements ne se croisent plus. Les derniers documents se rouvrent bien.",
+            "ja": "一括処理が確認なしにファイルを置き換えることはなくなりました。保存が重なることもなく、最後のドキュメントも正しく開き直されます。",
+            "ru": "Пакетная обработка больше не заменяет файлы без вопроса. Два сохранения больше не пересекаются. Последние документы открываются снова как надо.",
+            "zh": "批处理不再未经询问就替换文件，两次保存不会再互相干扰，上次的文档也能正确重新打开。"
+          }
+        },
+        {
+          "icon": "gauge",
+          "name": {
+            "en": "Faster 3D effects",
+            "fr": "Effets 3D plus rapides",
+            "ja": "3D効果が高速に",
+            "ru": "3D-эффекты быстрее",
+            "zh": "3D 效果更快"
+          },
+          "text": {
+            "en": "3D text and objects render faster. Silk veil is nearly three times as fast, at the same quality.",
+            "fr": "Les textes et objets en 3D se calculent plus vite. Le voile de soie va presque trois fois plus vite, à la même qualité.",
+            "ja": "3Dの文字やオブジェクトの描画が速くなりました。「絹のベール」は同じ品質のまま、約3倍の速さです。",
+            "ru": "3D-тексты и объекты рассчитываются быстрее. «Шёлковая вуаль» почти втрое быстрее, качество то же.",
+            "zh": "3D 文字和物体的计算更快。“丝绸薄纱”快了近三倍，画质不变。"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.6.0/1.6.0.webp",
+        "sha256": "2878c7e01cc8dbcc1f8001c1763420eac6960c3448cbdedd881038345f82255f",
+        "size": 44056
+      },
+      "builds": {
+        "macos-arm64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.6.0/fichiers-1.6.0-macos-arm64.json",
+          "sha256": "ea4bb05fbf132991b0632f094edc12c8d3b9aecf84abe640e532485fd437c417",
+          "size": 6544
+        },
+        "macos-x64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.6.0/fichiers-1.6.0-macos-x64.json",
+          "sha256": "303d6e11e5ceda05ff972d89f5a9be3d545a98cc5b9690601747708f98ba43b3",
+          "size": 6542
+        },
+        "windows-x64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.6.0/fichiers-1.6.0-windows-x64.json",
+          "sha256": "d8ec8100325e8b6bd786f6f6dc96999d362dee66a2a334a37b83a12fc72144cd",
+          "size": 4108
+        }
+      }
+    },
+    {
       "version": "1.5.1",
       "date": "2026-12-27",
       "title": {
