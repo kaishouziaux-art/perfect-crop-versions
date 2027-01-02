@@ -3,6 +3,92 @@
   "page": "https://github.com/kaishouziaux-art/perfect-crop-versions",
   "posts": [
     {
+      "version": "1.8.0",
+      "date": "2027-01-02",
+      "title": {
+        "en": "Your layers make an entrance",
+        "fr": "Vos calques entrent en scène",
+        "ja": "レイヤーが登場する",
+        "ru": "Слои выходят на сцену",
+        "zh": "图层登场"
+      },
+      "points": [
+        {
+          "icon": "play",
+          "name": {
+            "en": "Animated entrance",
+            "fr": "Entrée animée",
+            "ja": "登場アニメーション",
+            "ru": "Анимация появления",
+            "zh": "入场动画"
+          },
+          "text": {
+            "en": "Each layer arrives in turn with real motion blur, then leaves again. A loop ready to export as GIF or WebP.",
+            "fr": "Chaque calque arrive à son tour, avec un vrai flou de mouvement, puis repart. Une boucle prête à exporter en GIF ou WebP.",
+            "ja": "レイヤーが1枚ずつ、本物のモーションブラーとともに現れて去ります。GIFやWebPに書き出せるループです。",
+            "ru": "Каждый слой появляется по очереди с настоящим размытием движения и уходит. Готовый цикл для GIF или WebP.",
+            "zh": "图层依次登场，带有真实的动态模糊，然后离场。可导出为循环的 GIF 或 WebP。"
+          }
+        },
+        {
+          "icon": "stack",
+          "name": {
+            "en": "Each its own path",
+            "fr": "Chacun son chemin",
+            "ja": "それぞれの道筋",
+            "ru": "Каждому свой путь",
+            "zh": "各走各路"
+          },
+          "text": {
+            "en": "Bars and lines glide along their own direction, everything else comes from the nearest edge.",
+            "fr": "Les barres et les traits filent dans leur propre sens, le reste vient du bord le plus proche.",
+            "ja": "棒や線は自分の向きに沿って滑り、ほかは一番近い端から入ります。",
+            "ru": "Полосы и линии скользят вдоль своего направления, остальное приходит от ближайшего края.",
+            "zh": "条形和线条沿自身方向滑入，其余图层从最近的边缘进入。"
+          }
+        },
+        {
+          "icon": "cube",
+          "name": {
+            "en": "Cleaner animated WebP",
+            "fr": "WebP animés plus propres",
+            "ja": "よりきれいなアニメーションWebP",
+            "ru": "Более чистые анимированные WebP",
+            "zh": "更干净的动态 WebP"
+          },
+          "text": {
+            "en": "No more small dark smudges around moving parts, in all your animations.",
+            "fr": "Plus de petites bavures sombres autour de ce qui bouge, dans toutes vos animations.",
+            "ja": "動く部分のまわりの小さな暗いにじみが、すべてのアニメーションでなくなりました。",
+            "ru": "Вокруг движущихся частей больше нет тёмных пятен во всех анимациях.",
+            "zh": "所有动画中，移动部分周围不再有细小的暗色污迹。"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.8.0/1.8.0.webp",
+        "sha256": "1bfc396550b21cdd98d4476e9dc0d64ec550745aa9d31ebce23e57ee584c8de1",
+        "size": 19546
+      },
+      "builds": {
+        "macos-arm64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.8.0/fichiers-1.8.0-macos-arm64.json",
+          "sha256": "9b4b8e3e0b54fa705effa3096e2db31f6640f9d3bd1d0a3ea30649dbf3d6dbb2",
+          "size": 6543
+        },
+        "macos-x64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.8.0/fichiers-1.8.0-macos-x64.json",
+          "sha256": "40cca5a98719aa9bd953fd72cfe569bdbcfa88188ebe7eb93dc436d3fdccf7e5",
+          "size": 6542
+        },
+        "windows-x64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.8.0/fichiers-1.8.0-windows-x64.json",
+          "sha256": "89a989ff2fc1067b474a312e9461a6e41344d8b924d4e53a250f3343aabd0dee",
+          "size": 4108
+        }
+      }
+    },
+    {
       "version": "1.7.0",
       "date": "2027-01-02",
       "title": {
