@@ -1,8 +1,8 @@
 """Son de l'extrait 5.70 → 10.867 : voix avec effets mot par mot, vrais bruitages CC0, prod. usage : extrait_son.py dossier_f2 sortie.wav [dossier packs si 1re fois]"""
-import sys,os,glob,shutil,subprocess,numpy as np,soundfile as sf,pyloudnorm as pyln
+import json,sys,os,glob,shutil,subprocess,numpy as np,soundfile as sf,pyloudnorm as pyln
 from scipy.signal import butter,sosfilt,fftconvolve,resample_poly
 from scipy.ndimage import uniform_filter1d
-SR=48000;BT=60/124;A,B=5.70,10.8667;N=int((B-A)*SR);H=os.path.dirname(os.path.abspath(__file__));SD=H+'/../assets/son/';os.makedirs(SD,exist_ok=True)
+SR=48000;BT=60/124;FILM=bool(os.environ.get('FILM'));A,B=(0,59.7667) if FILM else (5.70,10.8667);N=int((B-A)*SR);H=os.path.dirname(os.path.abspath(__file__));SD=H+'/../assets/son/';os.makedirs(SD,exist_ok=True)
 D2,OUT=sys.argv[1:3];R=np.random.default_rng(3);M=pyln.Meter(SR)
 filt=lambda x,f,k,o=2:sosfilt(butter(o,f,k,fs=SR,output='sos'),x,axis=0)
 tE,tM,tV,tL,tD=6.38,7.44,8.08,8.66,8.9259;tY=tD+1.38*BT;tR=tD+2*BT;tP=tD+3.5*BT;BUL=[6.9,7.03,7.16]
@@ -76,21 +76,28 @@ S('boom-hit-strong',tR,-3);S('clang-1',tR,-7,0,.35,st_=-3);S('impactBell_heavy_0
 for k in range(3):S('clang-4',tR+.24+.11*k*(1-.12*k),-17-4*k,.2,st_=-5)
 # le jack ressort : ploc
 S('transform-stretch',tP-.07,-14,.3,st_=7);S('pop-large-out',tP,-3,.4);S('pop-3',tP+.005,-9,.4);S('spring-5',tP+.06,-15,.6,st_=2);syn(ronfle(.16),tP,-17,.5);S('foley-plastic-touch',tP+.2,-10,.7)
+if FILM:exec(open(H+'/suite_son.py').read())
 w=wet[:N];fx=fx[:N]+conv(w,salle(.7,.16,300,8000))*.9;fx=filt(fx,32,'high')
 # ---------- MIXAGE : la voix garde son niveau, les bruits s'effacent sous elle
 def limit(x,th):
     from scipy.ndimage import minimum_filter1d
     up=np.abs(resample_poly(x,4,1,axis=0)).max(1).reshape(-1,4).max(1);g=np.minimum(1,th/np.maximum(up,1e-9));L=int(.004*SR);return uniform_filter1d(minimum_filter1d(g,2*L+1),L)[:,None]
-ev=np.sqrt(np.maximum(filt(v**2,12,'low',1),0));p=np.clip(ev/np.percentile(ev[:i_(tD)],80),0,1);p=uniform_filter1d(p,int(.03*SR));p[i_(tD):]=0
+ev=np.sqrt(np.maximum(filt(v**2,12,'low',1),0));p=np.clip(ev/np.percentile(ev[:i_(tD)],80),0,1);p=uniform_filter1d(p,int(.03*SR));p[i_(tD):i_(tD)+int(1.9*SR)]=0
 cr=filt(fx,[600,4500],'band');fx=fx-cr*(.5*p)[:,None];fx*=(1-.38*p)[:,None];fx*=.62
-j=i_(tD);duk=np.ones(N);duk[j:]=.8;ef*=duk[:,None]
+j=i_(tD);duk=np.ones(N);duk[j:j+int(1.93*SR)]=.8;ef*=duk[:,None]
 if len(sys.argv)>4:ef*=0
+if FILM:mus=mus.copy();z=i_(tF);mus[z:]=0;mus[z-96:z]*=np.linspace(1,0,96)[:,None]
 mix=voix*limit(voix,.7)+ef+fx+mus*.97
 for _ in range(5):q=limit(mix,10**(-1.6/20))
-fin=mix*q;n=int(.004*SR);fin[:n]*=np.linspace(0,1,n)[:,None];n=int(.03*SR);fin[-n:]*=np.linspace(1,0,n)[:,None]
+fin=mix*q
+if FILM:
+    for n,x in(('voix',(voix+ef)*q),('prod',mus*.97*q),('bruitages',fx*q)):sf.write(OUT[:-4]+f'-{n}-seule.wav',x,SR,subtype='PCM_24')
+n=int(.004*SR);fin[:n]*=np.linspace(0,1,n)[:,None];n=int(.03*SR);fin[-n:]*=np.linspace(1,0,n)[:,None]
 sf.write(OUT,fin,SR,subtype='PCM_24')
 db=lambda x:20*np.log10(np.sqrt((x**2).mean())+1e-7);b=lambda x:filt(x,[300,4000],'band')
 print('LUFS',round(M.integrated_loudness(fin),1),'crête',round(20*np.log10(np.abs(resample_poly(fin,4,1,axis=0)).max()),2),'limiteur',round(20*np.log10(q.min()),1))
 for n,a,c in(('on a envie',5.72,6.33),('enc*le',6.33,6.75),('oreilles',6.86,7.24),('que ce soit',7.22,7.42),('magique',7.42,8.05),('vraiment',8.08,8.25),('on veut',8.25,8.63),('loin',8.64,8.92)):
     s=slice(i_(a),i_(c));print(f'{n:12s} voix devant bruits {db(b(voix)[s])-db(b(fx+mus)[s]):5.1f} dB, effet de voix {db(b(ef)[s])-db(b(voix)[s]):6.1f} dB')
+if FILM:
+    PLS=json.load(open(H+'/../plan.json'));d=[(round(db(b(voix)[int(x*SR):int(y*SR)])-db(b(fx+mus)[int(x*SR):int(y*SR)]),1),x) for x,y,_ in PLS['segs']];print('voix devant, par phrase',d);print({n:round(M.integrated_loudness(fin[int(t*SR):int((t+l*BT)*SR)]),1) for n,t,l in PLS['musique']})
 print('solo',round(M.integrated_loudness(fin[i_(tD):i_(tR)]),1),round(M.integrated_loudness(fin[i_(tR):]),1),' echo/prod',round(db(b(ef)[i_(tD):i_(tR)])-db(b(mus)[i_(tD):i_(tR)]),1),' fx/prod',round(db(fx[i_(tD):])-db(mus[i_(tD):]),1));print(len(JR),'sons')
