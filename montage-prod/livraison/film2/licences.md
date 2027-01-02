@@ -29,3 +29,11 @@ Anton, Abril Fatface, VT323 : OFL 1.1. Permanent Marker : Apache 2.0. Usage comm
 
 ## Code
 three.js et opentype.js : MIT.
+
+## Extrait 5 s (nouvelle direction)
+- Meubles, plantes, livres, vase, lampe, bois, enduit, cuir et lumière « apartment » : Poly Haven, CC0 (paquets npm `fitout-assets` et `@pmndrs/assets`).
+- Jack, câble, enceintes, clavier, cassette, tasse, écran : modélisés dans `film2/src/chambre.js`.
+- Bruitages enregistrés, SFX Kit by Wyzowl, CC0 (npm `@fastmotion/sfx`) : boom-hit-soft.flac, boom-hit-strong.flac, cinematic-metal-big.flac, digital-power-up.flac, digital-static.flac, faller-1s-strong.flac, foley-plastic-slide.flac, foley-plastic-touch.flac, mechanical-latch-heavy.flac, mechanical-ratchet-light.flac, move-zoom-in.flac, pop-large-bubble.flac, pop-large-out.flac, props-book-close.flac, reverse-whoosh-medium-strong.flac, reverse-whoosh-short-soft.flac, shimmer-long-soft.flac, transform-inflate.flac, transform-stretch.flac, whoosh-fast-hard.flac, whoosh-fast-soft.flac, whoosh-medium-hard.flac, whoosh-slow-medium.flac.
+- Bruitages de Kenney, d'OpenGameArt et de Freesound, annoncés CC0 par le paquet npm `game-sound-effects` : clang-1.mp3, clang-4.mp3, creak1.mp3, creak2.mp3, impactBell_heavy_002.mp3, impactGlass_heavy_001.mp3, impactGlass_heavy_003.mp3, impactPlank_medium_000.mp3, impactPlank_medium_002.mp3, impactPlank_medium_003.mp3, pop-3.mp3, porcelain-1.mp3, porcelain-2.mp3, porcelain-3.mp3, porcelain-5.mp3, spring-1.mp3, spring-4.mp3, spring-5.mp3, squish-1.mp3.
+- Synthétisés : ronflette du jack, câble tendu.
+- Police Hanken Grotesk : OFL 1.1.

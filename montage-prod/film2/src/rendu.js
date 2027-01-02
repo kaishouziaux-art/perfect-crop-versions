@@ -1,7 +1,7 @@
 // node rendu.js images "t1,t2" dossier [largeur] [n]   |   node rendu.js video sortie.mp4 t0 t1 [n] [workers]
 const{chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path'),{spawn}=require('child_process');const R=path.join(__dirname,'..'),A=process.argv.slice(2);
 const mt={'.js':'text/javascript','.html':'text/html','.json':'application/json','.png':'image/png','.jpg':'image/jpeg'};
-(async()=>{const s=http.createServer((q,r)=>{const f=path.join(R,decodeURIComponent(q.url.split('?')[0]));fs.readFile(f,(e,d)=>{r.writeHead(e?404:200,{'content-type':mt[path.extname(f)]||'application/octet-stream'});r.end(d)})});await new Promise(k=>s.listen(0,k));const u=`http://localhost:${s.address().port}/src/film.html`;
+(async()=>{const s=http.createServer((q,r)=>{const f=path.join(R,decodeURIComponent(q.url.split('?')[0]));fs.readFile(f,(e,d)=>{r.writeHead(e?404:200,{'content-type':mt[path.extname(f)]||'application/octet-stream'});r.end(d)})});await new Promise(k=>s.listen(0,k));const u=`http://localhost:${s.address().port}/src/${process.env.PAGE||"film"}.html`;
 const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
 const pg=async(w,n)=>{const p=await b.newPage();p.on('pageerror',e=>console.log('ERREUR',e.message));p.on('console',m=>{if(m.type()==='error'&&!/GPU stall/.test(m.text()))console.log(m.text().slice(0,400))});await p.goto(u+`?w=${w}&n=${n}`);await p.waitForFunction('window.pret',null,{timeout:60000});return p};
 const cap=(p,t,q=.95)=>p.evaluate(([t,q])=>{img(t);return document.querySelector('canvas').toDataURL('image/jpeg',q).split(',')[1]},[t,q]).then(x=>Buffer.from(x,'base64'));
