@@ -26,6 +26,14 @@ t,n=mu['drop'];x=ph(rec[int(FULL*SR):int((FULL+16*BT)*SR)+int(.3*SR)]);pt(music,
 # lit discret du début : la mélodie finale, très filtrée, comme derrière une porte
 pt(music,fade(filt(rec[int(PM*SR):int((PM+8*BT)*SR)][:int(W(14)*SR)],900,'low'),.01,.1),0,.5)
 # --- bruitages
+def froisse(d,n=26):   # papier qu'on met en boule : rafale de petits craquements
+    x=np.zeros(int(d*SR));
+    for k in range(n):
+        i=int((k/n)**1.2*(d-.05)*SR);c=nz(.012+.03*R.random());c=c*np.exp(-np.arange(len(c))/SR/.008)*(.4+.6*R.random());x[i:i+len(c)]+=c[:len(x)-i]
+    return filt(x,[900,7000],'band')*1.6
+def battant(t,n=6):    # lamelles qui claquent l'une après l'autre
+    for k in range(n):F(click(1500+k*220),t+.05+k*.035,.45,(-.4,.4)[k%2]);F(whoosh(.14,400,3000),t+k*.035,.16,(-.4,.4)[k%2])
+for i in range(12):F(click(1800+i*130),W(14)+.14+i*.075,.22,(i%4-1.5)*.3,n='notes FL' if i==0 else '')
 F(impact(65),0,.5,n='ouverture');F(whoosh(.5,300,5000),.05,.3)
 for i,k in enumerate((2,4,6)):F(impact([98,82,65][i],.45),W(k)-.02,.34,n='mot');F(tear(.16),W(k)-.05,.3,(-.3,.3,0)[i])
 F(whoosh(.28,500,6000),W(8)-.2,.4);F(impact(55,.9),W(8)+.2,.6,n='horloge');F(ding(784,.7),W(8)+.24,.16);[F(tick(i%2),W(8)+.45+i*.16,.3) for i in range(3)]
@@ -38,24 +46,24 @@ F(boing(150,.5),W(33)+.05,.3,.5,.1,'oreille')
 F(tear(.3),W(34)-.1,.55,n='transition');[F(ding(f,1),W(36)+.05+i*.06,.14,(i%3-1)*.5,.5) for i,f in enumerate((1046.5,1244.5,1568,2093,2489))]
 F(filt(whoosh(1.1,120,900),1800,'low'),W(41)-.1,1.0,0,.1,'fusée');F(filt(nz(1.0)*np.linspace(.2,1,int(1.0*SR))**2,[60,900],'band'),W(41)-.05,.5);F(impact(49,.8),W(44)-.03,.4)
 t=mu['drums'][0];F(impact(49,.6),t,.3,n='drums')
-F(tear(.3),W(45)-.12,.6,n='transition');F(whoosh(.25),W(47)-.1,.3,.4);F(pop(240),W(47)+.2,.3,.4);F(whoosh(.25),W(53)-.2,.25);F(impact(98,.4),W(54)+.1,.3);F(whoosh(.35,300,5000),W(56)-.2,.4);F(boing(190,.3),W(56)+.1,.14)
+F(froisse(.34),W(45)-.08,.75,n='boule');F(whoosh(.3,300,2500),W(45)+.2,.35,.4);F(whoosh(.25,300,4000),mu['drums'][0]-.2,.4);F(whoosh(.25),W(47)-.1,.3,.4);F(pop(240),W(47)+.2,.3,.4);F(whoosh(.25),W(53)-.2,.25);F(impact(98,.4),W(54)+.1,.3);F(whoosh(.35,300,5000),W(56)-.2,.4);F(boing(190,.3),W(56)+.1,.14)
 for i in range(4):F(impact(65+i*6,.3),W(60)+.08+i*.06,.3,(i-1.5)*.3)
-F(whoosh(.3,4000,300),W(62)-.15,.35)
+F(filt(whoosh(.42,500,3500),900,'high'),W(62)-.07,.5,-.2,n='page');F(froisse(.18,7),W(62)+.02,.4)
 for k,f in((63,523),(65,622),(67,784)):F(pop(f),W(k)-.03,.3);F(impact(87,.25),W(k),.2)
 F(whoosh(.3,200,2500),W(65)-.15,.25,-.4);F(impact(55,.7),W(69)-.01,.35,n='mâchoire');F(boing(98,.5),W(69)+.1,.22)
 F(crickets(.75),W(69)+.45,.1,.3,.2,'silence');F(tick(),W(69)+.7,.3)
-F(snare(3),W(70)-.03,.5,n='coupe');F(filt(whoosh(.5,2500,500),3500,'low'),W(72)-.1,.3);F(click(2600),W(74)+.02,.7,n='lunettes');F(ding(1568,.6),W(74)+.05,.13)
+F(snare(3),W(70)-.03,.5,n='coupe');F(click(900),W(70)-.02,.6);F(whoosh(.3,1500,200),W(70)+.15,.35);F(impact(90,.2),W(70)+.48,.3);F(filt(whoosh(.5,2500,500),3500,'low'),W(72)-.1,.3);F(click(2600),W(74)+.02,.7,n='lunettes');F(ding(1568,.6),W(74)+.05,.13)
 F(whoosh(.3),W(75)-.25,.3,.5);F(filt(whoosh(.8,150,1200),2200,'low'),W(78)-.15,1,.3,.1,'décollage');F(filt(nz(.7)*np.linspace(1,.2,int(.7*SR)),[70,1200],'band'),W(78)-.1,.4,.3);F(impact(49,.6),W(80)-.02,.4)
-F(tear(.3),W(81)-.14,.55,n='transition');F(whoosh(.45,200,3500),W(85)-.15,.35);F(impact(65,.5),W(85)+.2,.25)
+F(whoosh(.5,200,7000),W(81)-.3,.65,n='fouet');F(whoosh(.45,200,3500),W(85)-.15,.35);F(impact(65,.5),W(85)+.2,.25)
 for i,k in((0,90),(1,91)):F(ding((784,1046.5)[i],1.2),W(k)-.02,.18,(-.3,.3)[i],.5)
 F(impact(82,.5),W(94),.3);[F(pop((392,523)[i]),W((95,96)[i]),.35,(-.5,.5)[i]) for i in(0,1)];F(impact(110,.25),W(100)+.05,.45,n='tampon')
-F(tear(.3),W(107)-.14,.6,n='transition');F(pop(330),W(110)+.05,.3);F(scrib(.18),W(114),.4);F(impact(55,.8),W(115),.5,n='gratuit');F(ding(1318.5,.9),W(115)+.06,.2,0,.4)
+battant(W(107)-.06);E.append([round(W(107)-.06,3),'lamelles']);F(pop(330),W(110)+.05,.3);F(scrib(.18),W(114),.4);F(impact(55,.8),W(115),.5,n='gratuit');F(ding(1318.5,.9),W(115)+.06,.2,0,.4)
 F(whoosh(.35),W(116)-.2,.4);F(pop(440),W(124),.25);F(scrib(.4),W(131),.35,-.2,n='cercle');F(whoosh(.2),W(133)-.1,.2)
 for i in range(6):F(click(3200+R.integers(600)),W(136)+(W(137)+.12-W(136))*(i+1)/6,.42,(i%3-1)*.15,n='frappe' if i==0 else '');F(knock(i),W(136)+(W(137)+.12-W(136))*(i+1)/6,.5,(i%3-1)*.2)
 F(ding(1046.5,.5),W(137)+.22,.22);F(whoosh(.55,400,6000),W(138),.5,.3);F(tear(.14),W(143)-.02,.35);F(impact(65,.5),W(142)+.06,.35,n='MP');F(ding(1568,.7),W(145),.15,0,.4)
 F(tear(.3),W(147)-.18,.55,n='transition');F(whoosh(.3,3000,500),W(147)-.05,.25);F(pop(260),W(147)+.25,.4,n='chapeau')
 F(fade(sine(620,.5,760,.1)*ex(.5,.4)*.5+.3*np.sign(sine(622,.5,762,.1)),.02,.08),W(149)-.02,.2,.3,.1,'mirliton');F(impact(82,.4),W(153),.35)
-F(tear(.3),W(154)-.14,.55,n='transition');F(crowd(1.6),W(154),.2,0,.2);[F(pop(300+R.integers(500)),W(154)+i*.03,.09,R.uniform(-.8,.8)) for i in range(20)];F(impact(73,.5),W(162),.35);F(impact(87,.4),W(168),.3)
+F(click(900),W(154)-.06,.6,n='photo');F(whoosh(.5,2500,200),W(154)+.02,.5);F(crowd(1.6),W(154),.2,0,.2);[F(pop(300+R.integers(500)),W(154)+i*.03,.09,R.uniform(-.8,.8)) for i in range(20)];F(impact(73,.5),W(162),.35);F(impact(87,.4),W(168),.3)
 t0=W(169)-.05;F(fade(sine(520,.7,70,.25)*.7,.002,.05),t0,.35,0,.1,'bug');F(buzz(.18),W(171),.16);F(crickets(1.15),t0+.45,.12,.4,.2,'criquets');F(pop(180),W(176),.35)
 F(whoosh(.35,300,6000),W(178)-.2,.7,n='hop');F(impact(60,.6),W(178)+.08,.5);F(tear(.3),W(180)-.12,.5,n='transition');F(filt(whoosh(.5,500,90),700,'low'),W(180),.4)
 d=mu['drop'][0];F(riser(.62)*.9,d-.66,.4,0,.1,'montée');F(whoosh(.45,200,9000),d-.46,.6);F(impact(41,1.5),d,.5,0,.2,'DROP');F(glass(.9),d,.16,0,.3)
