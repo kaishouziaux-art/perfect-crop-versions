@@ -11,9 +11,9 @@ japonais et chinois.
 
 | Votre ordinateur | |
 |:--|:--|
-| **Windows 10 et 11**, 64 bits | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.6.0-installateur-leger.zip)** · 78 Mo |
-| **Mac, puce Apple** (M1 et suivantes), macOS 11 ou plus récent | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.6.0-mac-apple.dmg)** · 76 Mo |
-| **Mac, processeur Intel**, macOS 11 ou plus récent | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.6.0-mac-intel.dmg)** · 80 Mo |
+| **Windows 10 et 11**, 64 bits | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.7.0-installateur-leger.zip)** · 78 Mo |
+| **Mac, puce Apple** (M1 et suivantes), macOS 11 ou plus récent | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.7.0-mac-apple.dmg)** · 75 Mo |
+| **Mac, processeur Intel**, macOS 11 ou plus récent | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.7.0-mac-intel.dmg)** · 80 Mo |
 
 **Déjà installé ?** Les nouvelles versions arrivent dans le logiciel : menu du logo, « Actualités ».
 
@@ -57,6 +57,12 @@ C'est à faire une seule fois ([ce qu'en dit Apple](https://support.apple.com/fr
 
 ## Nouveautés
 
+### 1.7.0 · Vos calques dans l'espace
+
+- **Vue éclatée** : Les calques s'écartent en 3D, la pile tourne, puis tout se referme sur l'image. Une boucle à exporter en GIF ou WebP.
+- **Pivot en 3D** : Ctrl et la poignée ronde : le calque tourne dans l'espace comme une carte. Majuscule garde un seul axe.
+- **Au bon fond** : La vue éclatée choisit un fond clair ou noir selon vos calques, et garde la transparence d'une image détourée.
+
 ### 1.6.0 · Des réglages pour tout
 
 - **Plus de 230 réglages** : Outils, texte, couleurs, clavier, fichiers, vitesse, effets, blocs, détourage… Chacun a son explication, une recherche les trouve tous, et Ctrl+K aussi.
@@ -65,12 +71,12 @@ C'est à faire une seule fois ([ce qu'en dit Apple](https://support.apple.com/fr
 - **Plus sûr** : Un lot ne remplace plus jamais un fichier sans demander. Deux enregistrements ne se croisent plus. Les derniers documents se rouvrent bien.
 - **Effets 3D plus rapides** : Les textes et objets en 3D se calculent plus vite. Le voile de soie va presque trois fois plus vite, à la même qualité.
 
+<details>
+<summary><b>Versions précédentes</b></summary>
+
 ### 1.5.1 · Export corrigé
 
 - **Toutes les tailles sortent justes** : Avec une taille différente de 100 %, l’image exportée sortait toute blanche ou transparente. Couleurs et transparence sont maintenant les bonnes, à toutes les tailles.
-
-<details>
-<summary><b>Versions précédentes</b></summary>
 
 ### 1.5.0 · Perfect Crop arrive sur Mac
 
@@ -130,9 +136,9 @@ Chinese.
 
 | Your computer | |
 |:--|:--|
-| **Windows 10 and 11**, 64-bit | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.6.0-installateur-leger.zip)** · 78 MB |
-| **Mac, Apple silicon** (M1 and later), macOS 11 or later | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.6.0-mac-apple.dmg)** · 76 MB |
-| **Mac, Intel processor**, macOS 11 or later | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.6.0-mac-intel.dmg)** · 80 MB |
+| **Windows 10 and 11**, 64-bit | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.7.0-installateur-leger.zip)** · 78 MB |
+| **Mac, Apple silicon** (M1 and later), macOS 11 or later | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.7.0-mac-apple.dmg)** · 75 MB |
+| **Mac, Intel processor**, macOS 11 or later | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.7.0-mac-intel.dmg)** · 80 MB |
 
 **Already installed?** New versions show up in the app: logo menu, "What's new".
 
@@ -175,6 +181,12 @@ Apple menu, "About This Mac".
 
 ## What's new
 
+### 1.7.0 · Your layers in space
+
+- **Exploded view**: Layers pull apart in 3D, the stack turns, then closes back into the picture. A loop to export as GIF or WebP.
+- **3D pivot**: Ctrl and the round handle: the layer turns in space like a card. Shift keeps a single axis.
+- **The right backdrop**: The exploded view picks a light or black backdrop from your layers, and keeps a cutout transparent.
+
 ### 1.6.0 · Settings for everything
 
 - **More than 230 settings**: Tools, text, colors, keyboard, files, speed, effects, nodes, cutouts… Each one is explained, one search finds them all, and so does Ctrl+K.
@@ -183,12 +195,12 @@ Apple menu, "About This Mac".
 - **Safer**: A batch never replaces a file without asking. Two saves can no longer overlap. Your last documents reopen properly.
 - **Faster 3D effects**: 3D text and objects render faster. Silk veil is nearly three times as fast, at the same quality.
 
+<details>
+<summary><b>Earlier versions</b></summary>
+
 ### 1.5.1 · Export fixed
 
 - **Every size now comes out right**: When the size was not 100%, the exported image came out all white or transparent. Colors and transparency are now right at every size.
-
-<details>
-<summary><b>Earlier versions</b></summary>
 
 ### 1.5.0 · Perfect Crop comes to the Mac
 

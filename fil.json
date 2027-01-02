@@ -3,6 +3,92 @@
   "page": "https://github.com/kaishouziaux-art/perfect-crop-versions",
   "posts": [
     {
+      "version": "1.7.0",
+      "date": "2027-01-02",
+      "title": {
+        "en": "Your layers in space",
+        "fr": "Vos calques dans l'espace",
+        "ja": "レイヤーが空間へ",
+        "ru": "Ваши слои в пространстве",
+        "zh": "让图层进入空间"
+      },
+      "points": [
+        {
+          "icon": "stack",
+          "name": {
+            "en": "Exploded view",
+            "fr": "Vue éclatée",
+            "ja": "分解ビュー",
+            "ru": "Взрыв-схема",
+            "zh": "爆炸视图"
+          },
+          "text": {
+            "en": "Layers pull apart in 3D, the stack turns, then closes back into the picture. A loop to export as GIF or WebP.",
+            "fr": "Les calques s'écartent en 3D, la pile tourne, puis tout se referme sur l'image. Une boucle à exporter en GIF ou WebP.",
+            "ja": "レイヤーが3Dで離れ、回転して、また元の画像に戻ります。GIFやWebPに書き出せるループです。",
+            "ru": "Слои расходятся в 3D, стопка поворачивается и снова складывается в картинку. Готовый цикл для GIF или WebP.",
+            "zh": "图层在 3D 空间中分开、旋转，再合拢成原图。可导出为循环的 GIF 或 WebP。"
+          }
+        },
+        {
+          "icon": "cube",
+          "name": {
+            "en": "3D pivot",
+            "fr": "Pivot en 3D",
+            "ja": "3D回転",
+            "ru": "Поворот в 3D",
+            "zh": "3D 旋转"
+          },
+          "text": {
+            "en": "Ctrl and the round handle: the layer turns in space like a card. Shift keeps a single axis.",
+            "fr": "Ctrl et la poignée ronde : le calque tourne dans l'espace comme une carte. Majuscule garde un seul axe.",
+            "ja": "Ctrlと丸いハンドルで、レイヤーがカードのように空間で回ります。Shiftで1つの軸だけに。",
+            "ru": "Ctrl и круглая ручка: слой поворачивается в пространстве, как карточка. Shift оставляет одну ось.",
+            "zh": "按住 Ctrl 拖动圆形控制点，图层会像卡片一样在空间中旋转。按住 Shift 只绕一个轴。"
+          }
+        },
+        {
+          "icon": "play",
+          "name": {
+            "en": "The right backdrop",
+            "fr": "Au bon fond",
+            "ja": "ちょうどよい背景",
+            "ru": "Подходящий фон",
+            "zh": "合适的背景"
+          },
+          "text": {
+            "en": "The exploded view picks a light or black backdrop from your layers, and keeps a cutout transparent.",
+            "fr": "La vue éclatée choisit un fond clair ou noir selon vos calques, et garde la transparence d'une image détourée.",
+            "ja": "分解ビューはレイヤーに合わせて明るい背景か黒を選び、切り抜き画像の透明部分も保ちます。",
+            "ru": "Взрыв-схема сама выбирает светлый или чёрный фон и сохраняет прозрачность вырезанного изображения.",
+            "zh": "爆炸视图会根据图层选择浅色或黑色背景，并保留抠图的透明部分。"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.7.0/1.7.0.webp",
+        "sha256": "8ee62c192c7ae34491b1348775705cce638c76e9de0d206d822e13bf2c1f59a0",
+        "size": 27418
+      },
+      "builds": {
+        "macos-arm64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.7.0/fichiers-1.7.0-macos-arm64.json",
+          "sha256": "75863c07ac27070e99d7779435c96cdfab47adc347d58bb0fc941c02ea60cc02",
+          "size": 6543
+        },
+        "macos-x64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.7.0/fichiers-1.7.0-macos-x64.json",
+          "sha256": "7b4cc813da5920ca7fb719656975ec8b7ae8a8e29231952d33b22cfc11b9bc25",
+          "size": 6541
+        },
+        "windows-x64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.7.0/fichiers-1.7.0-windows-x64.json",
+          "sha256": "b31bb6d036eec5d690350749643893eb0ce04e4b8f7584d399e4e727d6d6d652",
+          "size": 4108
+        }
+      }
+    },
+    {
       "version": "1.6.0",
       "date": "2026-12-28",
       "title": {
