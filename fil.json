@@ -3,6 +3,92 @@
   "page": "https://github.com/kaishouziaux-art/perfect-crop-versions",
   "posts": [
     {
+      "version": "1.9.0",
+      "date": "2027-01-02",
+      "title": {
+        "en": "Turn anything 3D in one click",
+        "fr": "Mettez tout en 3D, en un clic",
+        "ja": "ワンクリックで何でも3Dに",
+        "ru": "Всё в 3D одним щелчком",
+        "zh": "一键将任何对象转为 3D"
+      },
+      "points": [
+        {
+          "icon": "cube",
+          "name": {
+            "en": "Turn into 3D",
+            "fr": "Mettre en 3D",
+            "ja": "3Dにする",
+            "ru": "Сделать 3D",
+            "zh": "转为 3D"
+          },
+          "text": {
+            "en": "The first button in the bottom bar. A photo, a shape or a text gains volume, and the globe turns it.",
+            "fr": "Le premier bouton de la barre du bas. Une photo, une forme ou un texte prend du volume, et le globe le fait tourner.",
+            "ja": "下のバーの最初のボタンです。写真、シェイプ、テキストに立体感がつき、地球儀で回せます。",
+            "ru": "Первая кнопка на нижней панели. Фото, фигура или текст обретает объём, а глобус его поворачивает.",
+            "zh": "底部栏的第一个按钮。照片、形状或文字立刻有了立体感，并可用球标旋转。"
+          }
+        },
+        {
+          "icon": "image",
+          "name": {
+            "en": "The background goes by itself",
+            "fr": "Le fond s'en va tout seul",
+            "ja": "背景は自動で消えます",
+            "ru": "Фон исчезает сам",
+            "zh": "背景自动移除"
+          },
+          "text": {
+            "en": "A photo is cut out first. The original stays hidden just below, and comes back if you delete the 3D object.",
+            "fr": "Une photo est d'abord détourée. L'original reste juste dessous, caché, et revient si vous supprimez l'objet 3D.",
+            "ja": "写真はまず切り抜かれます。元の画像はすぐ下に隠れていて、3Dオブジェクトを削除すると戻ります。",
+            "ru": "Фото сначала вырезается. Оригинал остаётся скрытым слоем ниже и вернётся, если удалить 3D-объект.",
+            "zh": "照片会先自动抠图。原图隐藏在正下方，删除 3D 对象后会重新显示。"
+          }
+        },
+        {
+          "icon": "save",
+          "name": {
+            "en": "Maximum file size on export",
+            "fr": "Poids maximal à l'export",
+            "ja": "書き出しサイズの上限",
+            "ru": "Максимальный размер файла",
+            "zh": "导出大小上限"
+          },
+          "text": {
+            "en": "Ask for 200 kB in JPEG or WebP: the best quality that fits is found for you.",
+            "fr": "Demandez 200 ko en JPEG ou en WebP : la meilleure qualité qui tient est trouvée pour vous.",
+            "ja": "JPEGやWebPで200 KBと指定すれば、収まる最高の画質を自動で見つけます。",
+            "ru": "Укажите 200 КБ для JPEG или WebP: лучшее подходящее качество подберётся само.",
+            "zh": "为 JPEG 或 WebP 指定 200 KB，软件会自动找到符合限制的最佳品质。"
+          }
+        }
+      ],
+      "image": {
+        "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.9.0/1.9.0.webp",
+        "sha256": "8761f3b263bf0cf499ab4da2e8ad3ec87670a9126f6bc0bf2a5c20af3585ee20",
+        "size": 83280
+      },
+      "builds": {
+        "macos-arm64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.9.0/fichiers-1.9.0-macos-arm64.json",
+          "sha256": "87ea3ce483a419207b309f3d94b0633b643c44f72b7a5b897c3c24cb99e45853",
+          "size": 6544
+        },
+        "macos-x64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.9.0/fichiers-1.9.0-macos-x64.json",
+          "sha256": "6f2a707d9ddf797d4ccfb2f8a02dff8f10814f54e2a95ee6b59d6c25c343e1f4",
+          "size": 6542
+        },
+        "windows-x64": {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.9.0/fichiers-1.9.0-windows-x64.json",
+          "sha256": "de9ef8adb14341633b1c9b026c61552a081f0a1a74c1fae60246e794a4d6ece3",
+          "size": 4108
+        }
+      }
+    },
+    {
       "version": "1.8.0",
       "date": "2027-01-02",
       "title": {

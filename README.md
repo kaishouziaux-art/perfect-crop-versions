@@ -11,9 +11,9 @@ japonais et chinois.
 
 | Votre ordinateur | |
 |:--|:--|
-| **Windows 10 et 11**, 64 bits | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.8.0-installateur-leger.zip)** · 78 Mo |
-| **Mac, puce Apple** (M1 et suivantes), macOS 11 ou plus récent | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.8.0-mac-apple.dmg)** · 75 Mo |
-| **Mac, processeur Intel**, macOS 11 ou plus récent | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.8.0-mac-intel.dmg)** · 80 Mo |
+| **Windows 10 et 11**, 64 bits | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.9.0-installateur-leger.zip)** · 78 Mo |
+| **Mac, puce Apple** (M1 et suivantes), macOS 11 ou plus récent | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.9.0-mac-apple.dmg)** · 76 Mo |
+| **Mac, processeur Intel**, macOS 11 ou plus récent | **[Télécharger](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.9.0-mac-intel.dmg)** · 80 Mo |
 
 **Déjà installé ?** Les nouvelles versions arrivent dans le logiciel : menu du logo, « Actualités ».
 
@@ -57,20 +57,26 @@ C'est à faire une seule fois ([ce qu'en dit Apple](https://support.apple.com/fr
 
 ## Nouveautés
 
+### 1.9.0 · Mettez tout en 3D, en un clic
+
+- **Mettre en 3D** : Le premier bouton de la barre du bas. Une photo, une forme ou un texte prend du volume, et le globe le fait tourner.
+- **Le fond s'en va tout seul** : Une photo est d'abord détourée. L'original reste juste dessous, caché, et revient si vous supprimez l'objet 3D.
+- **Poids maximal à l'export** : Demandez 200 ko en JPEG ou en WebP : la meilleure qualité qui tient est trouvée pour vous.
+
 ### 1.8.0 · Vos calques entrent en scène
 
 - **Entrée animée** : Chaque calque arrive à son tour, avec un vrai flou de mouvement, puis repart. Une boucle prête à exporter en GIF ou WebP.
 - **Chacun son chemin** : Les barres et les traits filent dans leur propre sens, le reste vient du bord le plus proche.
 - **WebP animés plus propres** : Plus de petites bavures sombres autour de ce qui bouge, dans toutes vos animations.
 
+<details>
+<summary><b>Versions précédentes</b></summary>
+
 ### 1.7.0 · Vos calques dans l'espace
 
 - **Vue éclatée** : Les calques s'écartent en 3D, la pile tourne, puis tout se referme sur l'image. Une boucle à exporter en GIF ou WebP.
 - **Pivot en 3D** : Ctrl et la poignée ronde : le calque tourne dans l'espace comme une carte. Majuscule garde un seul axe.
 - **Au bon fond** : La vue éclatée choisit un fond clair ou noir selon vos calques, et garde la transparence d'une image détourée.
-
-<details>
-<summary><b>Versions précédentes</b></summary>
 
 ### 1.6.0 · Des réglages pour tout
 
@@ -142,9 +148,9 @@ Chinese.
 
 | Your computer | |
 |:--|:--|
-| **Windows 10 and 11**, 64-bit | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.8.0-installateur-leger.zip)** · 78 MB |
-| **Mac, Apple silicon** (M1 and later), macOS 11 or later | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.8.0-mac-apple.dmg)** · 75 MB |
-| **Mac, Intel processor**, macOS 11 or later | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.8.0-mac-intel.dmg)** · 80 MB |
+| **Windows 10 and 11**, 64-bit | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.9.0-installateur-leger.zip)** · 78 MB |
+| **Mac, Apple silicon** (M1 and later), macOS 11 or later | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.9.0-mac-apple.dmg)** · 76 MB |
+| **Mac, Intel processor**, macOS 11 or later | **[Download](https://github.com/kaishouziaux-art/perfect-crop-versions/raw/main/PerfectCrop-1.9.0-mac-intel.dmg)** · 80 MB |
 
 **Already installed?** New versions show up in the app: logo menu, "What's new".
 
@@ -187,20 +193,26 @@ Apple menu, "About This Mac".
 
 ## What's new
 
+### 1.9.0 · Turn anything 3D in one click
+
+- **Turn into 3D**: The first button in the bottom bar. A photo, a shape or a text gains volume, and the globe turns it.
+- **The background goes by itself**: A photo is cut out first. The original stays hidden just below, and comes back if you delete the 3D object.
+- **Maximum file size on export**: Ask for 200 kB in JPEG or WebP: the best quality that fits is found for you.
+
 ### 1.8.0 · Your layers make an entrance
 
 - **Animated entrance**: Each layer arrives in turn with real motion blur, then leaves again. A loop ready to export as GIF or WebP.
 - **Each its own path**: Bars and lines glide along their own direction, everything else comes from the nearest edge.
 - **Cleaner animated WebP**: No more small dark smudges around moving parts, in all your animations.
 
+<details>
+<summary><b>Earlier versions</b></summary>
+
 ### 1.7.0 · Your layers in space
 
 - **Exploded view**: Layers pull apart in 3D, the stack turns, then closes back into the picture. A loop to export as GIF or WebP.
 - **3D pivot**: Ctrl and the round handle: the layer turns in space like a card. Shift keeps a single axis.
 - **The right backdrop**: The exploded view picks a light or black backdrop from your layers, and keeps a cutout transparent.
-
-<details>
-<summary><b>Earlier versions</b></summary>
 
 ### 1.6.0 · Settings for everything
 
