@@ -118,8 +118,8 @@ F(impact(82,.5),28,.4,n='réveil');F(whoosh(.5),28.6,.3)
 for i in range(24):F(click(1500+60*i),29+i/12,.16+.006*i,(i%5-2)*.25)
 F(impact(65,.4),31,.0)
 for i,b in enumerate((31.5,33.5,35.5)):F(snare(i*17),b,.62,0,.1,n='caisse claire');F(voice([('m',.16,[1,.95,.8][i]),('m',.24,[.85,1.1,.7][i])],130),b+.75,.4)
-for i in range(10):F(snare(i*4),37.25+i/8,.34+.015*i,(i%2-.5)*.6)
-F(scrib(.12),38.6,.2);F(ding(783.99,.8),39,.45,0,.3);F(voice([('a',.13,1),('a',.25,1.2)],140),39.3,.45)
+for i in range(8):F(snare(i*4),37+i/8,.34+.015*i,(i%2-.5)*.6)
+F(ding(783.99,.8),38.25,.45,0,.3);F(voice([('a',.13,1),('a',.25,1.2)],140),38.6,.45)
 F(tear(.35),39.5,.6)
 # batterie
 for b in(42,43,44,14,16,18):F(whoosh(.28),b,.16,off=-.2)
@@ -135,7 +135,7 @@ F(click(800),60,.5)
 # dernier réglage
 F(crickets(7.9*BT),60.1,.07,.4)
 for b in range(60,68):F(tick(b%2),b,.28)
-for i,b in enumerate((61,64,65,66)):F(impact(82,.25),b,.14);F(click(2600),b+.5,.55);F(voice([('u',.08,1),('e',.09,1),('o',.14,.9)],[140,125,112,95][i]),b+.05,.33)
+for i,b in enumerate((60.5,62.5,64.5,66)):F(impact(82,.25),b,.14);F(click(2600),b+.5,.55);F(voice([('u',.08,1),('e',.09,1),('o',.14,.9)],[140,125,112,95][i]),b+.05,.33)
 # export
 for i in range(16):F(tick(1),68+i/8,.1+.015*i)
 F(ding(523.25,.3),70,.3,n='99 %');F(fly(4.6*BT),70.4,.55,.3,n='mouche')
@@ -162,7 +162,7 @@ F(tear(.3),99.6,.3)
 F(impact(41,1.5),112,.0);F(filt(whoosh(1.2,2000,200),2500,'low'),112,.2);F(tick(),112.9,.2);F(boing(160,.4),113.3,.12);F(pop(500),113.9,.15)
 F(voice([('o',.14,1),('e',.1,1.1),('o',.34,.85)],235),114.5,.75,n='voisine')
 F(ding(1046.5,.6),115.75,.3,0,.4);F(ding(1318.5,.6),116,.3,0,.4);F(voice([('u',.08,1),('e',.09,1),('o',.18,1.1)],140),117,.5)
-F(tick(),118,.4);F(tick(1),118.5,.4);F(tick(),119,.4);F(click(1900),119.5,.9,n='clic final')
+F(tick(),118,.4);F(tick(1),118.5,.4);F(click(1900),119,.9,n='clic final')
 # ---------------- MIX ----------------
 ir=R.standard_normal((int(1.1*SR),2))*np.exp(-np.arange(int(1.1*SR))/SR/.28)[:,None];ir=filt(ir,[250,6500],'band');ir/=np.sqrt((ir**2).sum(0))
 rv=np.stack([fftconvolve(wet[:,c],ir[:,c])[:len(fx)] for c in(0,1)],1);fx+=rv*.5
