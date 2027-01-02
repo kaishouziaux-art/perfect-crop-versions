@@ -1,0 +1,100 @@
+{
+  "format": 1,
+  "version": "1.7.0",
+  "system": "windows-x64",
+  "files": [
+    {
+      "path": "LICENCES.md",
+      "size": 27492,
+      "sha256": "73c7de51e70f913c14d89021b7633bf058b158514d8b6d39e4515c5ab9722213",
+      "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.5.0/LICENCES.md-73c7de51e70f.zst",
+      "packed": 6519
+    },
+    {
+      "path": "licences-tierces.txt",
+      "size": 712032,
+      "sha256": "406d88a3fa85460b42d415680bff84249025ba5995d10e689ce773f1954e7f12",
+      "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.5.0/licences-tierces.txt-406d88a3fa85.zst",
+      "packed": 30226
+    },
+    {
+      "path": "packs/LICENCE-sam2.txt",
+      "size": 12009,
+      "sha256": "0f4177704128733ada71e3fc3a096d994d66794ec6e63eaee547e1e444b0a2bb",
+      "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.1.0/packs-LICENCE-sam2.txt-0f4177704128.zst",
+      "packed": 4139
+    },
+    {
+      "path": "packs/objet.pack",
+      "size": 28576787,
+      "sha256": "7e7f725c1a46bb5f03f00931866224dc3424bd82681d4cf1a754e8ace2950ac3",
+      "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.1.0/packs-objet.pack-7e7f725c1a46.zst",
+      "packed": 28577453
+    },
+    {
+      "path": "packs/polices-affiches.pack",
+      "size": 52473784,
+      "sha256": "57615ea5b1cba97edc76d601ee8b951089cc769273004f5ba40cbceecf2db854",
+      "url": "",
+      "packed": 52335217,
+      "cut": [
+        {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.1.0/packs-polices-affiches.pack-57615ea5b1cb.zst.1",
+          "size": 50331648
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.1.0/packs-polices-affiches.pack-57615ea5b1cb.zst.2",
+          "size": 2003569
+        }
+      ]
+    },
+    {
+      "path": "packs/polices-base.pack",
+      "size": 39855265,
+      "sha256": "5eb6a14e9dc304ec61e94b26714681cd50b197a2e487259ba743bc70d5cb5d6f",
+      "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.1.0/packs-polices-base.pack-5eb6a14e9dc3.zst",
+      "packed": 39780299
+    },
+    {
+      "path": "packs/polices-manuscrites.pack",
+      "size": 37791581,
+      "sha256": "56adfa4abc5dbd3fed7c211a773f4742d1b502a7fb770b5cfd95ea644da1a232",
+      "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.1.0/packs-polices-manuscrites.pack-56adfa4abc5d.zst",
+      "packed": 37239036
+    },
+    {
+      "path": "perfect-crop.exe",
+      "size": 140662272,
+      "sha256": "cec0dd6485c0ef17ce69d5a88bdf0a15a6020fc2e215765b36842d923c0d0f06",
+      "url": "",
+      "packed": 50777836,
+      "cut": [
+        {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.7.0/perfect-crop.exe-cec0dd6485c0.zst.1",
+          "size": 50331648
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.7.0/perfect-crop.exe-cec0dd6485c0.zst.2",
+          "size": 446188
+        }
+      ],
+      "patches": [
+        {
+          "from": "b2bceb7e3d8a0926ae9866da43a768ec81ab476a885715bd78cf2e98af1abcef",
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.7.0/perfect-crop.exe-b2bceb7e3d8a-cec0dd6485c0.diff",
+          "size": 14938133
+        },
+        {
+          "from": "ce2eeff246ab075bf773d1ef46bd713a07c037561fce82e9f99b06376e73fd6a",
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.7.0/perfect-crop.exe-ce2eeff246ab-cec0dd6485c0.diff",
+          "size": 19622215
+        },
+        {
+          "from": "27ae278cd4be5d5428e58db3e66581ab65d7c0843184663eb0293d827399d33d",
+          "url": "https://raw.githubusercontent.com/kaishouziaux-art/perfect-crop-versions/main/1.7.0/perfect-crop.exe-27ae278cd4be-cec0dd6485c0.diff",
+          "size": 19601106
+        }
+      ]
+    }
+  ]
+}
